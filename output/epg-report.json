@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:19:25.433790-03:00",
+  "generated_at": "2026-11-28T19:34:22.024957-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG-M3U/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -46,12 +46,12 @@
   ],
   "channels": {
     "configured": 61,
-    "with_programs": 45
+    "with_programs": 47
   },
   "programs": {
-    "total": 1040,
+    "total": 1090,
     "by_source": {
-      "fallback": 1040
+      "fallback": 1090
     },
     "by_channel": {
       "Band.br": 22,
@@ -79,6 +79,7 @@
       "Premiere6.br": 4,
       "Premiere7.br": 4,
       "RecordTV.br": 18,
+      "RedeGloboTeresina.br": 20,
       "RedeTV.br": 21,
       "SBT.br": 15,
       "SBTNews.br": 18,
@@ -97,14 +98,15 @@
       "TVClube.br": 18,
       "TVCultura.br": 63,
       "VenusTV.br": 17,
+      "Viva.br": 30,
       "sexprive-brasileirinhas.br": 25,
       "tv.assembleia.piaui.br": 82
     }
   },
   "attempts": {
-    "total": 158,
-    "successful": 90,
-    "failed": 68
+    "total": 154,
+    "successful": 94,
+    "failed": 60
   },
   "files": {
     "epg": "output/epg.xml",
@@ -1616,21 +1618,10 @@
       "date": "2026-11-28",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 30,
       "url": "https://mi.tv/br/canais/viva",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "Viva.br",
-      "channel_name": "VIVA",
-      "date": "2026-11-28",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/viva: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "Viva.br",
@@ -1638,21 +1629,10 @@
       "date": "2026-11-29",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 30,
       "url": "https://mi.tv/br/canais/viva",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "Viva.br",
-      "channel_name": "VIVA",
-      "date": "2026-11-29",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/viva: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "TVAlvoradaDoSul.br",
@@ -1792,21 +1772,10 @@
       "date": "2026-11-28",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 20,
       "url": "https://mi.tv/br/canais/rede-globo-teresina",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "RedeGloboTeresina.br",
-      "channel_name": "REDE GLOBO TERESINA",
-      "date": "2026-11-28",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/rede-globo-teresina: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "RedeGloboTeresina.br",
@@ -1814,21 +1783,10 @@
       "date": "2026-11-29",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 20,
       "url": "https://mi.tv/br/canais/rede-globo-teresina",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "RedeGloboTeresina.br",
-      "channel_name": "REDE GLOBO TERESINA",
-      "date": "2026-11-29",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/rede-globo-teresina: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "SBTPiaui.br",
