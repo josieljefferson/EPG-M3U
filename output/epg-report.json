@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:19:57.955439-03:00",
+  "generated_at": "2026-12-03T14:23:57.569981-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG-M3U/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -49,16 +49,16 @@
     "with_programs": 47
   },
   "programs": {
-    "total": 1128,
+    "total": 1129,
     "by_source": {
-      "fallback": 1128
+      "fallback": 1129
     },
     "by_channel": {
       "Band.br": 21,
       "BandPiaui.br": 23,
       "BandSports.br": 24,
       "CNNBrasil.br": 26,
-      "CanalUOL.br": 20,
+      "CanalUOL.br": 21,
       "Cancaonova.br": 35,
       "DiscoveryChannel.br": 31,
       "ESPN.br": 14,
@@ -1399,7 +1399,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 20,
+      "programs": 21,
       "url": "https://mi.tv/br/canais/canal-uol",
       "error": ""
     },
@@ -1410,7 +1410,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 20,
+      "programs": 21,
       "url": "https://mi.tv/br/canais/canal-uol",
       "error": ""
     },
