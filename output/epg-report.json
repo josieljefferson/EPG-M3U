@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:39:08.025690-03:00",
+  "generated_at": "2026-12-05T00:04:52.195275-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG-M3U/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -46,21 +46,20 @@
   ],
   "channels": {
     "configured": 61,
-    "with_programs": 47
+    "with_programs": 45
   },
   "programs": {
-    "total": 1134,
+    "total": 1109,
     "by_source": {
-      "fallback": 1134
+      "fallback": 1109
     },
     "by_channel": {
       "Band.br": 21,
       "BandPiaui.br": 23,
-      "BandSports.br": 26,
+      "BandSports.br": 27,
       "CNNBrasil.br": 25,
       "CanalUOL.br": 19,
       "Cancaonova.br": 40,
-      "DiscoveryChannel.br": 28,
       "ESPN.br": 16,
       "ESPN2.br": 21,
       "GETV.br": 6,
@@ -77,7 +76,6 @@
       "Premiere3.br": 3,
       "Premiere4.br": 3,
       "Premiere6.br": 3,
-      "Premiere7.br": 3,
       "RecordTV.br": 26,
       "RedeGloboTeresina.br": 24,
       "RedeTV.br": 19,
@@ -96,7 +94,7 @@
       "TVBrasil.br": 55,
       "TVCidadeVerde.br": 18,
       "TVClube.br": 24,
-      "TVCultura.br": 65,
+      "TVCultura.br": 70,
       "VenusTV.br": 16,
       "Viva.br": 29,
       "sexprive-brasileirinhas.br": 36,
@@ -104,9 +102,9 @@
     }
   },
   "attempts": {
-    "total": 154,
-    "successful": 94,
-    "failed": 60
+    "total": 158,
+    "successful": 90,
+    "failed": 68
   },
   "files": {
     "epg": "output/epg.xml",
@@ -365,7 +363,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 26,
+      "programs": 27,
       "url": "https://mi.tv/br/canais/bandsports",
       "error": ""
     },
@@ -376,7 +374,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 26,
+      "programs": 27,
       "url": "https://mi.tv/br/canais/bandsports",
       "error": ""
     },
@@ -804,10 +802,21 @@
       "date": "2026-12-04",
       "source": "mitv",
       "priority": 1,
-      "success": true,
-      "programs": 3,
+      "success": false,
+      "programs": 0,
       "url": "https://mi.tv/br/canais/premiere-7",
-      "error": ""
+      "error": "Nenhuma programação válida encontrada (0)."
+    },
+    {
+      "channel_id": "Premiere7.br",
+      "channel_name": "PREMIERE 7",
+      "date": "2026-12-04",
+      "source": "guiadetv",
+      "priority": 2,
+      "success": false,
+      "programs": 0,
+      "url": "https://www.guiadetv.com/busca",
+      "error": "https://www.guiadetv.com/canal/premiere-7: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
     },
     {
       "channel_id": "Premiere7.br",
@@ -815,10 +824,21 @@
       "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
-      "success": true,
-      "programs": 3,
+      "success": false,
+      "programs": 0,
       "url": "https://mi.tv/br/canais/premiere-7",
-      "error": ""
+      "error": "Nenhuma programação válida encontrada (0)."
+    },
+    {
+      "channel_id": "Premiere7.br",
+      "channel_name": "PREMIERE 7",
+      "date": "2026-12-05",
+      "source": "guiadetv",
+      "priority": 2,
+      "success": false,
+      "programs": 0,
+      "url": "https://www.guiadetv.com/busca",
+      "error": "https://www.guiadetv.com/canal/premiere-7: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
     },
     {
       "channel_id": "PremiereFC.br",
@@ -1068,10 +1088,21 @@
       "date": "2026-12-04",
       "source": "mitv",
       "priority": 1,
-      "success": true,
-      "programs": 28,
+      "success": false,
+      "programs": 0,
       "url": "https://mi.tv/br/canais/discovery-channel",
-      "error": ""
+      "error": "Nenhuma programação válida encontrada (0)."
+    },
+    {
+      "channel_id": "DiscoveryChannel.br",
+      "channel_name": "DISCOVERY CHANNEL",
+      "date": "2026-12-04",
+      "source": "guiadetv",
+      "priority": 2,
+      "success": false,
+      "programs": 0,
+      "url": "https://www.guiadetv.com/busca",
+      "error": "https://www.guiadetv.com/canal/discovery-channel: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
     },
     {
       "channel_id": "DiscoveryChannel.br",
@@ -1079,10 +1110,21 @@
       "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
-      "success": true,
-      "programs": 28,
+      "success": false,
+      "programs": 0,
       "url": "https://mi.tv/br/canais/discovery-channel",
-      "error": ""
+      "error": "Nenhuma programação válida encontrada (0)."
+    },
+    {
+      "channel_id": "DiscoveryChannel.br",
+      "channel_name": "DISCOVERY CHANNEL",
+      "date": "2026-12-05",
+      "source": "guiadetv",
+      "priority": 2,
+      "success": false,
+      "programs": 0,
+      "url": "https://www.guiadetv.com/busca",
+      "error": "https://www.guiadetv.com/canal/discovery-channel: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
     },
     {
       "channel_id": "InvestigacaoDiscovery.br",
@@ -1175,7 +1217,7 @@
     {
       "channel_id": "GloboSP.br",
       "channel_name": "GLOBO SP",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1186,7 +1228,7 @@
     {
       "channel_id": "GloboSP.br",
       "channel_name": "GLOBO SP",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1197,7 +1239,7 @@
     {
       "channel_id": "RecordTV.br",
       "channel_name": "RECORD TV",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1208,7 +1250,7 @@
     {
       "channel_id": "RecordTV.br",
       "channel_name": "RECORD TV",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1219,7 +1261,7 @@
     {
       "channel_id": "RedeTV.br",
       "channel_name": "REDE TV",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1230,7 +1272,7 @@
     {
       "channel_id": "RedeTV.br",
       "channel_name": "REDE TV",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1241,7 +1283,7 @@
     {
       "channel_id": "SBT.br",
       "channel_name": "SBT",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1252,7 +1294,7 @@
     {
       "channel_id": "SBT.br",
       "channel_name": "SBT",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1263,7 +1305,7 @@
     {
       "channel_id": "SBTRio.br",
       "channel_name": "SBT RIO DE JANEIRO",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": false,
@@ -1274,7 +1316,7 @@
     {
       "channel_id": "SBTRio.br",
       "channel_name": "SBT RIO DE JANEIRO",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "guiadetv",
       "priority": 2,
       "success": false,
@@ -1285,7 +1327,7 @@
     {
       "channel_id": "SBTRio.br",
       "channel_name": "SBT RIO DE JANEIRO",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": false,
@@ -1296,7 +1338,7 @@
     {
       "channel_id": "SBTRio.br",
       "channel_name": "SBT RIO DE JANEIRO",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "guiadetv",
       "priority": 2,
       "success": false,
@@ -1307,7 +1349,7 @@
     {
       "channel_id": "TVBrasil.br",
       "channel_name": "TV BRASIL",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1318,7 +1360,7 @@
     {
       "channel_id": "TVBrasil.br",
       "channel_name": "TV BRASIL",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1329,29 +1371,29 @@
     {
       "channel_id": "TVCultura.br",
       "channel_name": "TV CULTURA",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 65,
+      "programs": 70,
       "url": "https://mi.tv/br/canais/cultura-hd",
       "error": ""
     },
     {
       "channel_id": "TVCultura.br",
       "channel_name": "TV CULTURA",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 65,
+      "programs": 70,
       "url": "https://mi.tv/br/canais/cultura-hd",
       "error": ""
     },
     {
       "channel_id": "BandNews.br",
       "channel_name": "BANDNEWS",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": false,
@@ -1362,7 +1404,7 @@
     {
       "channel_id": "BandNews.br",
       "channel_name": "BANDNEWS",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "guiadetv",
       "priority": 2,
       "success": false,
@@ -1373,7 +1415,7 @@
     {
       "channel_id": "BandNews.br",
       "channel_name": "BANDNEWS",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": false,
@@ -1384,7 +1426,7 @@
     {
       "channel_id": "BandNews.br",
       "channel_name": "BANDNEWS",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "guiadetv",
       "priority": 2,
       "success": false,
@@ -1395,7 +1437,7 @@
     {
       "channel_id": "CanalUOL.br",
       "channel_name": "CANAL UOL",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1406,7 +1448,7 @@
     {
       "channel_id": "CanalUOL.br",
       "channel_name": "CANAL UOL",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1417,7 +1459,7 @@
     {
       "channel_id": "CNNBrasil.br",
       "channel_name": "CNN BRASIL",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1428,7 +1470,7 @@
     {
       "channel_id": "CNNBrasil.br",
       "channel_name": "CNN BRASIL",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1439,7 +1481,7 @@
     {
       "channel_id": "GloboNews.br",
       "channel_name": "GLOBO NEWS",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1450,7 +1492,7 @@
     {
       "channel_id": "GloboNews.br",
       "channel_name": "GLOBO NEWS",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1461,7 +1503,7 @@
     {
       "channel_id": "JovemPanNews.br",
       "channel_name": "JOVEM PAN NEWS",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1472,7 +1514,7 @@
     {
       "channel_id": "JovemPanNews.br",
       "channel_name": "JOVEM PAN NEWS",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1483,7 +1525,7 @@
     {
       "channel_id": "RecordNews.br",
       "channel_name": "RECORD NEWS",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": false,
@@ -1494,7 +1536,7 @@
     {
       "channel_id": "RecordNews.br",
       "channel_name": "RECORD NEWS",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "guiadetv",
       "priority": 2,
       "success": false,
@@ -1505,7 +1547,7 @@
     {
       "channel_id": "RecordNews.br",
       "channel_name": "RECORD NEWS",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": false,
@@ -1516,7 +1558,7 @@
     {
       "channel_id": "RecordNews.br",
       "channel_name": "RECORD NEWS",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "guiadetv",
       "priority": 2,
       "success": false,
@@ -1527,7 +1569,7 @@
     {
       "channel_id": "SBTNews.br",
       "channel_name": "SBT NEWS",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1538,7 +1580,7 @@
     {
       "channel_id": "SBTNews.br",
       "channel_name": "SBT NEWS",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1549,7 +1591,7 @@
     {
       "channel_id": "Multishow.br",
       "channel_name": "MULTISHOW",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1560,7 +1602,7 @@
     {
       "channel_id": "Multishow.br",
       "channel_name": "MULTISHOW",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1571,7 +1613,7 @@
     {
       "channel_id": "TNTNovelas.br",
       "channel_name": "TNT NOVELAS",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": false,
@@ -1582,7 +1624,7 @@
     {
       "channel_id": "TNTNovelas.br",
       "channel_name": "TNT NOVELAS",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "guiadetv",
       "priority": 2,
       "success": false,
@@ -1593,7 +1635,7 @@
     {
       "channel_id": "TNTNovelas.br",
       "channel_name": "TNT NOVELAS",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": false,
@@ -1604,7 +1646,7 @@
     {
       "channel_id": "TNTNovelas.br",
       "channel_name": "TNT NOVELAS",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "guiadetv",
       "priority": 2,
       "success": false,
@@ -1615,7 +1657,7 @@
     {
       "channel_id": "Viva.br",
       "channel_name": "VIVA",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1626,7 +1668,7 @@
     {
       "channel_id": "Viva.br",
       "channel_name": "VIVA",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1637,7 +1679,7 @@
     {
       "channel_id": "TVAlvoradaDoSul.br",
       "channel_name": "TV ALVORADA DO SUL",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1648,7 +1690,7 @@
     {
       "channel_id": "TVAlvoradaDoSul.br",
       "channel_name": "TV ALVORADA DO SUL",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1659,7 +1701,7 @@
     {
       "channel_id": "MeioNorte.br",
       "channel_name": "MEIO NORTE",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1670,7 +1712,7 @@
     {
       "channel_id": "MeioNorte.br",
       "channel_name": "MEIO NORTE",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1681,7 +1723,7 @@
     {
       "channel_id": "MeioNorteHD.br",
       "channel_name": "MEIO NORTE HD",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1692,7 +1734,7 @@
     {
       "channel_id": "MeioNorteHD.br",
       "channel_name": "MEIO NORTE HD",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1703,7 +1745,7 @@
     {
       "channel_id": "Playboy.br",
       "channel_name": "PLAYBOY",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1714,7 +1756,7 @@
     {
       "channel_id": "Playboy.br",
       "channel_name": "PLAYBOY",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1725,7 +1767,7 @@
     {
       "channel_id": "PlayboyHD.br",
       "channel_name": "PLAYBOY HD",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1736,7 +1778,7 @@
     {
       "channel_id": "PlayboyHD.br",
       "channel_name": "PLAYBOY HD",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1747,7 +1789,7 @@
     {
       "channel_id": "VenusTV.br",
       "channel_name": "VENUS TV",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1758,7 +1800,7 @@
     {
       "channel_id": "VenusTV.br",
       "channel_name": "VENUS TV",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1769,7 +1811,7 @@
     {
       "channel_id": "RedeGloboTeresina.br",
       "channel_name": "REDE GLOBO TERESINA",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1780,7 +1822,7 @@
     {
       "channel_id": "RedeGloboTeresina.br",
       "channel_name": "REDE GLOBO TERESINA",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1791,7 +1833,7 @@
     {
       "channel_id": "SBTPiaui.br",
       "channel_name": "SBT PIAUÍ",
-      "date": "2026-12-04",
+      "date": "2026-12-05",
       "source": "mitv",
       "priority": 1,
       "success": true,
@@ -1802,7 +1844,7 @@
     {
       "channel_id": "SBTPiaui.br",
       "channel_name": "SBT PIAUÍ",
-      "date": "2026-12-05",
+      "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
       "success": true,
