@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T09:08:37.181180-03:00",
+  "generated_at": "2026-12-05T19:27:56.674085-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG-M3U/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -49,13 +49,13 @@
     "with_programs": 47
   },
   "programs": {
-    "total": 1100,
+    "total": 1104,
     "by_source": {
-      "fallback": 1100
+      "fallback": 1104
     },
     "by_channel": {
       "Band.br": 21,
-      "BandPiaui.br": 22,
+      "BandPiaui.br": 23,
       "BandSports.br": 22,
       "CNNBrasil.br": 25,
       "CanalUOL.br": 30,
@@ -96,7 +96,7 @@
       "TVBrasil.br": 49,
       "TVCidadeVerde.br": 16,
       "TVClube.br": 21,
-      "TVCultura.br": 63,
+      "TVCultura.br": 66,
       "VenusTV.br": 17,
       "Viva.br": 28,
       "sexprive-brasileirinhas.br": 25,
@@ -167,7 +167,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 22,
+      "programs": 23,
       "url": "https://mi.tv/br/canais/band-piaui-hd",
       "error": ""
     },
@@ -178,7 +178,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 22,
+      "programs": 23,
       "url": "https://mi.tv/br/canais/band-piaui-hd",
       "error": ""
     },
@@ -1333,7 +1333,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 63,
+      "programs": 66,
       "url": "https://mi.tv/br/canais/cultura-hd",
       "error": ""
     },
@@ -1344,7 +1344,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 63,
+      "programs": 66,
       "url": "https://mi.tv/br/canais/cultura-hd",
       "error": ""
     },
