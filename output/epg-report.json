@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:33:39.932778-03:00",
+  "generated_at": "2026-12-06T19:48:43.435298-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG-M3U/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -46,12 +46,12 @@
   ],
   "channels": {
     "configured": 61,
-    "with_programs": 45
+    "with_programs": 47
   },
   "programs": {
-    "total": 973,
+    "total": 993,
     "by_source": {
-      "fallback": 973
+      "fallback": 993
     },
     "by_channel": {
       "Band.br": 18,
@@ -65,6 +65,7 @@
       "ESPN2.br": 16,
       "GETV.br": 7,
       "GloboNews.br": 29,
+      "GloboSP.br": 15,
       "InvestigacaoDiscovery.br": 33,
       "JovemPanNews.br": 15,
       "MeioNorte.br": 17,
@@ -75,6 +76,7 @@
       "Premiere2.br": 5,
       "Premiere3.br": 3,
       "Premiere4.br": 3,
+      "Premiere6.br": 5,
       "Premiere7.br": 3,
       "RecordTV.br": 19,
       "RedeGloboTeresina.br": 15,
@@ -102,9 +104,9 @@
     }
   },
   "attempts": {
-    "total": 158,
-    "successful": 90,
-    "failed": 68
+    "total": 154,
+    "successful": 94,
+    "failed": 60
   },
   "files": {
     "epg": "output/epg.xml",
@@ -780,21 +782,10 @@
       "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 5,
       "url": "https://mi.tv/br/canais/premiere-6",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "Premiere6.br",
-      "channel_name": "PREMIERE 6",
-      "date": "2026-12-06",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/premiere-6: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "Premiere6.br",
@@ -802,21 +793,10 @@
       "date": "2026-12-07",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 5,
       "url": "https://mi.tv/br/canais/premiere-6",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "Premiere6.br",
-      "channel_name": "PREMIERE 6",
-      "date": "2026-12-07",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/premiere-6: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "Premiere7.br",
@@ -1198,21 +1178,10 @@
       "date": "2026-12-06",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 15,
       "url": "https://mi.tv/br/canais/globo-sp",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "GloboSP.br",
-      "channel_name": "GLOBO SP",
-      "date": "2026-12-06",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/globo-sp: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "GloboSP.br",
@@ -1220,21 +1189,10 @@
       "date": "2026-12-07",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 15,
       "url": "https://mi.tv/br/canais/globo-sp",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "GloboSP.br",
-      "channel_name": "GLOBO SP",
-      "date": "2026-12-07",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/globo-sp: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "RecordTV.br",
