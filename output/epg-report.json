@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T06:31:14.799788-03:00",
+  "generated_at": "2026-12-10T15:09:47.135139-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG-M3U/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -49,16 +49,16 @@
     "with_programs": 47
   },
   "programs": {
-    "total": 1115,
+    "total": 1122,
     "by_source": {
-      "fallback": 1115
+      "fallback": 1122
     },
     "by_channel": {
       "Band.br": 21,
-      "BandPiaui.br": 24,
+      "BandPiaui.br": 25,
       "BandSports.br": 24,
       "CNNBrasil.br": 24,
-      "CanalUOL.br": 20,
+      "CanalUOL.br": 21,
       "Cancaonova.br": 35,
       "DiscoveryChannel.br": 30,
       "ESPN.br": 16,
@@ -96,7 +96,7 @@
       "TVBrasil.br": 58,
       "TVCidadeVerde.br": 17,
       "TVClube.br": 24,
-      "TVCultura.br": 65,
+      "TVCultura.br": 70,
       "VenusTV.br": 17,
       "Viva.br": 31,
       "sexprive-brasileirinhas.br": 35,
@@ -167,7 +167,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 24,
+      "programs": 25,
       "url": "https://mi.tv/br/canais/band-piaui-hd",
       "error": ""
     },
@@ -178,7 +178,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 24,
+      "programs": 25,
       "url": "https://mi.tv/br/canais/band-piaui-hd",
       "error": ""
     },
@@ -1333,7 +1333,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 65,
+      "programs": 70,
       "url": "https://mi.tv/br/canais/cultura-hd",
       "error": ""
     },
@@ -1344,7 +1344,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 65,
+      "programs": 70,
       "url": "https://mi.tv/br/canais/cultura-hd",
       "error": ""
     },
@@ -1399,7 +1399,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 20,
+      "programs": 21,
       "url": "https://mi.tv/br/canais/canal-uol",
       "error": ""
     },
@@ -1410,7 +1410,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 20,
+      "programs": 21,
       "url": "https://mi.tv/br/canais/canal-uol",
       "error": ""
     },
