@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:33:36.463923-03:00",
+  "generated_at": "2026-12-18T06:49:59.973695-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG-M3U/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -46,12 +46,12 @@
   ],
   "channels": {
     "configured": 61,
-    "with_programs": 45
+    "with_programs": 44
   },
   "programs": {
-    "total": 1085,
+    "total": 1033,
     "by_source": {
-      "fallback": 1085
+      "fallback": 1033
     },
     "by_channel": {
       "Band.br": 21,
@@ -59,11 +59,10 @@
       "BandSports.br": 24,
       "CNNBrasil.br": 25,
       "CanalUOL.br": 17,
-      "Cancaonova.br": 41,
       "DiscoveryChannel.br": 26,
       "ESPN.br": 18,
       "ESPN2.br": 19,
-      "GETV.br": 6,
+      "GloboNews.br": 15,
       "GloboSP.br": 24,
       "InvestigacaoDiscovery.br": 35,
       "JovemPanNews.br": 13,
@@ -87,6 +86,7 @@
       "SexyHot.br": 30,
       "Space.br": 24,
       "SporTV.br": 23,
+      "SporTV2.br": 16,
       "SporTV3.br": 7,
       "TNT.br": 32,
       "TVAlvoradaDoSul.br": 23,
@@ -97,14 +97,13 @@
       "TVCultura.br": 65,
       "VenusTV.br": 17,
       "Viva.br": 30,
-      "sexprive-brasileirinhas.br": 36,
       "tv.assembleia.piaui.br": 82
     }
   },
   "attempts": {
-    "total": 158,
-    "successful": 90,
-    "failed": 68
+    "total": 160,
+    "successful": 88,
+    "failed": 72
   },
   "files": {
     "epg": "output/epg.xml",
@@ -142,10 +141,21 @@
       "date": "2026-12-18",
       "source": "mitv",
       "priority": 1,
-      "success": true,
-      "programs": 41,
+      "success": false,
+      "programs": 0,
       "url": "https://mi.tv/br/canais/canc-o-nova",
-      "error": ""
+      "error": "Nenhuma programação válida encontrada (0)."
+    },
+    {
+      "channel_id": "Cancaonova.br",
+      "channel_name": "TV CANÇÃO NOVA",
+      "date": "2026-12-18",
+      "source": "guiadetv",
+      "priority": 2,
+      "success": false,
+      "programs": 0,
+      "url": "https://www.guiadetv.com/busca",
+      "error": "https://www.guiadetv.com/canal/canc-o-nova: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
     },
     {
       "channel_id": "Cancaonova.br",
@@ -153,10 +163,21 @@
       "date": "2026-12-19",
       "source": "mitv",
       "priority": 1,
-      "success": true,
-      "programs": 41,
+      "success": false,
+      "programs": 0,
       "url": "https://mi.tv/br/canais/canc-o-nova",
-      "error": ""
+      "error": "Nenhuma programação válida encontrada (0)."
+    },
+    {
+      "channel_id": "Cancaonova.br",
+      "channel_name": "TV CANÇÃO NOVA",
+      "date": "2026-12-19",
+      "source": "guiadetv",
+      "priority": 2,
+      "success": false,
+      "programs": 0,
+      "url": "https://www.guiadetv.com/busca",
+      "error": "https://www.guiadetv.com/canal/canc-o-nova: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
     },
     {
       "channel_id": "BandPiaui.br",
@@ -252,10 +273,21 @@
       "date": "2026-12-18",
       "source": "mitv",
       "priority": 1,
-      "success": true,
-      "programs": 36,
+      "success": false,
+      "programs": 0,
       "url": "https://mi.tv/br/canais/sexprive-brasileirinhas",
-      "error": ""
+      "error": "Nenhuma programação válida encontrada (0)."
+    },
+    {
+      "channel_id": "sexprive-brasileirinhas.br",
+      "channel_name": "SEXPRIVE",
+      "date": "2026-12-18",
+      "source": "guiadetv",
+      "priority": 2,
+      "success": false,
+      "programs": 0,
+      "url": "https://www.guiadetv.com/busca",
+      "error": "https://www.guiadetv.com/canal/sexprive-brasileirinhas: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
     },
     {
       "channel_id": "sexprive-brasileirinhas.br",
@@ -263,10 +295,21 @@
       "date": "2026-12-19",
       "source": "mitv",
       "priority": 1,
-      "success": true,
-      "programs": 36,
+      "success": false,
+      "programs": 0,
       "url": "https://mi.tv/br/canais/sexprive-brasileirinhas",
-      "error": ""
+      "error": "Nenhuma programação válida encontrada (0)."
+    },
+    {
+      "channel_id": "sexprive-brasileirinhas.br",
+      "channel_name": "SEXPRIVE",
+      "date": "2026-12-19",
+      "source": "guiadetv",
+      "priority": 2,
+      "success": false,
+      "programs": 0,
+      "url": "https://www.guiadetv.com/busca",
+      "error": "https://www.guiadetv.com/canal/sexprive-brasileirinhas: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
     },
     {
       "channel_id": "SextremeBrazil.br",
@@ -604,10 +647,21 @@
       "date": "2026-12-18",
       "source": "mitv",
       "priority": 1,
-      "success": true,
-      "programs": 6,
+      "success": false,
+      "programs": 0,
       "url": "https://mi.tv/br/canais/ge-tv",
-      "error": ""
+      "error": "Nenhuma programação válida encontrada (0)."
+    },
+    {
+      "channel_id": "GETV.br",
+      "channel_name": "GE TV",
+      "date": "2026-12-18",
+      "source": "guiadetv",
+      "priority": 2,
+      "success": false,
+      "programs": 0,
+      "url": "https://www.guiadetv.com/busca",
+      "error": "https://www.guiadetv.com/canal/ge-tv: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
     },
     {
       "channel_id": "GETV.br",
@@ -615,10 +669,21 @@
       "date": "2026-12-19",
       "source": "mitv",
       "priority": 1,
-      "success": true,
-      "programs": 6,
+      "success": false,
+      "programs": 0,
       "url": "https://mi.tv/br/canais/ge-tv",
-      "error": ""
+      "error": "Nenhuma programação válida encontrada (0)."
+    },
+    {
+      "channel_id": "GETV.br",
+      "channel_name": "GE TV",
+      "date": "2026-12-19",
+      "source": "guiadetv",
+      "priority": 2,
+      "success": false,
+      "programs": 0,
+      "url": "https://www.guiadetv.com/busca",
+      "error": "https://www.guiadetv.com/canal/ge-tv: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
     },
     {
       "channel_id": "NSports.br",
@@ -890,21 +955,10 @@
       "date": "2026-12-18",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 16,
       "url": "https://mi.tv/br/canais/sportv-2",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "SporTV2.br",
-      "channel_name": "SPORTV 2",
-      "date": "2026-12-18",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/sportv-2: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "SporTV2.br",
@@ -912,21 +966,10 @@
       "date": "2026-12-19",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 16,
       "url": "https://mi.tv/br/canais/sportv-2",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "SporTV2.br",
-      "channel_name": "SPORTV 2",
-      "date": "2026-12-19",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/sportv-2: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "SporTV3.br",
@@ -1462,21 +1505,10 @@
       "date": "2026-12-18",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 15,
       "url": "https://mi.tv/br/canais/globo-news",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "GloboNews.br",
-      "channel_name": "GLOBO NEWS",
-      "date": "2026-12-18",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/globo-news: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "GloboNews.br",
@@ -1484,21 +1516,10 @@
       "date": "2026-12-19",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 15,
       "url": "https://mi.tv/br/canais/globo-news",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "GloboNews.br",
-      "channel_name": "GLOBO NEWS",
-      "date": "2026-12-19",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/globo-news: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "JovemPanNews.br",

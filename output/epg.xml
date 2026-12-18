@@ -253,11 +253,11 @@
   <programme channel="CNNBrasil.br" start="20261218000000 -0300" stop="20261218010000 -0300">
     <title lang="pt-BR">CNN NewsNight With Abby Phillip News Abby Phillip adota uma abordagem inteligente e perspicaz para as maiores histórias do dia.</title>
   </programme>
-  <programme channel="Cancaonova.br" start="20261218000000 -0300" stop="20261218010000 -0300">
-    <title lang="pt-BR">Sorrindo pra Vida Religious Junte-se a um grupo diário de oração, música e meditação da palavra de Deus.</title>
-  </programme>
   <programme channel="ESPN.br" start="20261218000000 -0300" stop="20261218010000 -0300">
     <title lang="pt-BR">Mina de Passe Sports talk Acompanhe tudo sobre o futebol feminino.</title>
+  </programme>
+  <programme channel="GloboNews.br" start="20261218000000 -0300" stop="20261218010000 -0300">
+    <title lang="pt-BR">Jornal GloboNews - Edição da Meia-Noite News Narayanna Borges traz as repercussões das principais notícias no Brasil e no mundo.</title>
   </programme>
   <programme channel="SBTNews.br" start="20261218000000 -0300" stop="20261218020000 -0300">
     <title lang="pt-BR">Jornal do SBT News News Notícia sobre política, economia, internacional, saúde e tecnologia, no Brasil e no mundo.</title>
@@ -301,6 +301,9 @@
   <programme channel="TVClube.br" start="20261218002000 -0300" stop="20261218011000 -0300">
     <title lang="pt-BR">Jornal da Globo News O telejornal cobre os fatos do dia e as últimas notícias da noite. Conta com a colaboração de colunistas em áreas como economia</title>
   </programme>
+  <programme channel="SporTV2.br" start="20261218002000 -0300" stop="20261218022000 -0300">
+    <title lang="pt-BR">Norde Vôlei x Praia Clube/Uberlândia Superliga Masculina de Vôlei Todas as emoções da principal competição de vôlei masculino entre equipes brasileir</title>
+  </programme>
   <programme channel="SextremeBrazil.br" start="20261218002100 -0300" stop="20261218014600 -0300">
     <title lang="pt-BR">Experiências Universitárias Safadas Adults only / 2025 Casais amadores de verdade filmam suas fitas de sexo anal hardcore. Ela está preparando sua po</title>
   </programme>
@@ -315,9 +318,6 @@
   </programme>
   <programme channel="Premiere6.br" start="20261218003000 -0300" stop="20261218013000 -0300">
     <title lang="pt-BR">Premiere 6 Acompanhe a programação pay-per-view. googletag.cmd.push(function() { googletag.display('div-gpt-ad-1570786605020-0'); }); Sobre mi.tv A m</title>
-  </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218003000 -0300" stop="20261218020000 -0300">
-    <title lang="pt-BR">A Idade da Loba Adults only / 2006 Você vai se sentir um homem de verdade e ela vai se sentir uma menina em seus braços.</title>
   </programme>
   <programme channel="CanalUOL.br" start="20261218003000 -0300" stop="20261218023000 -0300">
     <title lang="pt-BR">UOL News - 2ª Edição News Fabíola Cidral e Diego Sarza trazem as notícias mais importantes do Brasil e do mundo em tempo real, com análises sobre os</title>
@@ -350,7 +350,7 @@
     <title lang="pt-BR">Swingers Adults only Gabi Benvenutti narra histórias de casais que decidem conhecer o mundo do swing. Cada episódio apresenta uma aventura sexual dif</title>
   </programme>
   <programme channel="TVAntena10.br" start="20261218004500 -0300" stop="20261218014500 -0300">
-    <title lang="pt-BR">Programação IURD Religious Atração é transmitida pela Igreja Universal do Reino de Deus. googletag.cmd.push(function() { googletag.display('div-gpt-a</title>
+    <title lang="pt-BR">Programação IURD Religious Atração é transmitida pela Igreja Universal do Reino de Deus. Sobre mi.tv A mi.tv é um guia de TV inteligente, com mais de</title>
   </programme>
   <programme channel="RecordTV.br" start="20261218004500 -0300" stop="20261218020000 -0300">
     <title lang="pt-BR">Fala que Eu te Escuto Talk Pastores e bispos da Igreja Universal do Reino de Deus debatem diariamente os temas mais relevantes da atualidade a partir</title>
@@ -373,9 +373,6 @@
   <programme channel="CNNBrasil.br" start="20261218010000 -0300" stop="20261218020000 -0300">
     <title lang="pt-BR">Laura Coates Live News Laura Coates mergulha na história com uma busca implacável pelos fatos.</title>
   </programme>
-  <programme channel="Cancaonova.br" start="20261218010000 -0300" stop="20261218020000 -0300">
-    <title lang="pt-BR">Nossa Missão É Evangelizar Religious Acompanhe pregações baseadas na palavra de Deus, realizadas em encontros de espiritualidade.</title>
-  </programme>
   <programme channel="SporTV.br" start="20261218010000 -0300" stop="20261218020000 -0300">
     <title lang="pt-BR">Bayern Munich x Werder Bremen Campeonato Alemão Todas as emoções das partidas da Bundesliga, primeira divisão de futebol masculino da Alemanha.</title>
   </programme>
@@ -384,6 +381,9 @@
   </programme>
   <programme channel="ESPN.br" start="20261218010000 -0300" stop="20261218030000 -0300">
     <title lang="pt-BR">Roma x Real Madrid Liga dos Campeões de Futebol Feminino Acompanhe as partidas da principal competição de futebol para equipes femininas da Europa. 0</title>
+  </programme>
+  <programme channel="GloboNews.br" start="20261218010000 -0300" stop="20261218030000 -0300">
+    <title lang="pt-BR">Em Pauta News O time de comentaristas analisa e debate os grandes temas políticos, econômicos, culturais e internacionais do dia, aprofundando os ass</title>
   </programme>
   <programme channel="RedeTV.br" start="20261218010000 -0300" stop="20261218030000 -0300">
     <title lang="pt-BR">Madrugada Animada Comedy João Kleber comanda uma atração cheia de humor, pegadinhas e esquetes divertidas.</title>
@@ -452,7 +452,7 @@
     <title lang="pt-BR">Um Milagre Temporada 2 Episódio 63 Os lances de Vuslat põem todos contra todos no hospital, e ela pede a Ali algo impossível.</title>
   </programme>
   <programme channel="SBT.br" start="20261218014500 -0300" stop="20261218024500 -0300">
-    <title lang="pt-BR">SBT Notícias News Os principais assuntos e notícias do Brasil e do mundo e tudo que ganhou repercussão durante o dia. googletag.cmd.push(function() {</title>
+    <title lang="pt-BR">SBT Notícias News Os principais assuntos e notícias do Brasil e do mundo e tudo que ganhou repercussão durante o dia. Sobre mi.tv A mi.tv é um guia d</title>
   </programme>
   <programme channel="SBTPiaui.br" start="20261218014500 -0300" stop="20261218024500 -0300">
     <title lang="pt-BR">SBT Notícias News Os principais assuntos e notícias do Brasil e do mundo e tudo que ganhou repercussão durante o dia. googletag.cmd.push(function() {</title>
@@ -492,15 +492,6 @@
   </programme>
   <programme channel="BandPiaui.br" start="20261218020000 -0300" stop="20261218021500 -0300">
     <title lang="pt-BR">+ Info Newsmagazine Reportagens especiais sobre assuntos variados do Brasil e do mundo.</title>
-  </programme>
-  <programme channel="Cancaonova.br" start="20261218020000 -0300" stop="20261218023000 -0300">
-    <title lang="pt-BR">Circulando Variety Cobertura de eventos, feiras, lançamentos e inaugurações, entre outras comemorações, além de matérias com novidades circulando por</title>
-  </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218020000 -0300" stop="20261218023000 -0300">
-    <title lang="pt-BR">Delícia Maranhense Adults only Para o estúdio Erotikaxxx, uma jovem mulher topa estrear fazendo uma dupla penetração.</title>
-  </programme>
-  <programme channel="GETV.br" start="20261218020000 -0300" stop="20261218030000 -0300">
-    <title lang="pt-BR">GE TV Special googletag.cmd.push(function() { googletag.display('div-gpt-ad-1570786605020-0'); }); Sobre mi.tv A mi.tv é um guia de TV inteligente, c</title>
   </programme>
   <programme channel="RecordTV.br" start="20261218020000 -0300" stop="20261218030000 -0300">
     <title lang="pt-BR">Inteligência e Fé Religious Programa de orações e bênçãos. No estúdio, fiéis da Universal compartilham histórias.</title>
@@ -547,14 +538,11 @@
   <programme channel="PlayboyHD.br" start="20261218021600 -0300" stop="20261218024200 -0300">
     <title lang="pt-BR">Mr. Skin's Year in Nudes: TV Adults only Conheça o incrível e sensual mundo de Mr. Skin, onde a beleza dos corpos das celebridades é exposta sem cens</title>
   </programme>
+  <programme channel="SporTV2.br" start="20261218022000 -0300" stop="20261218042000 -0300">
+    <title lang="pt-BR">Goiás x Guarulhos Superliga Masculina de Vôlei Todas as emoções da principal competição de vôlei masculino entre equipes brasileiras.</title>
+  </programme>
   <programme channel="Multishow.br" start="20261218022600 -0300" stop="20261218025000 -0300">
     <title lang="pt-BR">Chapolin Temporada 1 Episódio 141 - Operação Tripa-Seca Um casal sai de casa e deixa seu bebê sozinho. O problema é que Tripa Seca invade o lugar par</title>
-  </programme>
-  <programme channel="Cancaonova.br" start="20261218023000 -0300" stop="20261218024500 -0300">
-    <title lang="pt-BR">Palavra de Deus Religious Dom Walmor faz uma reflexão por meio da leitura do versículo do Evangelho do Dia. Um momento de oração dedicado a Nossa Sen</title>
-  </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218023000 -0300" stop="20261218030000 -0300">
-    <title lang="pt-BR">Celebridades Adults only Saiba tudo sobre os famosos que decidiram se aventurar no universo pornô.</title>
   </programme>
   <programme channel="CanalUOL.br" start="20261218023000 -0300" stop="20261218033000 -0300">
     <title lang="pt-BR">Na Pilha Educational Escritora e roteirista Tati Bernardi visita casa de personalidades para conversar sobre suas relações pessoais com literatura. D</title>
@@ -592,9 +580,6 @@
   <programme channel="VenusTV.br" start="20261218024300 -0300" stop="20261218040900 -0300">
     <title lang="pt-BR">F...a pelos D...s Adults only / 2024 Mulheres jovens cheias de tesão estão cansadas dos homens de sua idade. Elas querem ter seus seios balançados po</title>
   </programme>
-  <programme channel="Cancaonova.br" start="20261218024500 -0300" stop="20261218030000 -0300">
-    <title lang="pt-BR">Shows Canção Nova Religious Momento de louvor, oração e animação com canções ministradas por músicos católicos.</title>
-  </programme>
   <programme channel="JovemPanNews.br" start="20261218024500 -0300" stop="20261218050000 -0300">
     <title lang="pt-BR">Os Pingos nos Is News O programa aborda temas de política e economia em formato de bate-papo e discussão aberta.</title>
   </programme>
@@ -613,14 +598,11 @@
   <programme channel="DiscoveryChannel.br" start="20261218025500 -0300" stop="20261218034400 -0300">
     <title lang="pt-BR">Planeta Azul II Temporada 2 Episódio 3 - Recifes de Coral Estranhos, coloridos, vibrantes. Os recifes de coral são como metrópoles movimentadas. Os a</title>
   </programme>
-  <programme channel="Cancaonova.br" start="20261218030000 -0300" stop="20261218033000 -0300">
-    <title lang="pt-BR">Terço da Misericórdia Religious Junte-se à reza do Terço da Misericórdia com Maria do Rosário e envie seu pedido de oração.</title>
-  </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218030000 -0300" stop="20261218033000 -0300">
-    <title lang="pt-BR">Carona do Ted Adults only Se tudo pode acontecer entre quatro paredes, também pode sobre quatro rodas. Seguindo a onda das startups de mobilidade urb</title>
-  </programme>
   <programme channel="ESPN.br" start="20261218030000 -0300" stop="20261218040000 -0300">
     <title lang="pt-BR">Mundo F Os principais assuntos notícia no futebol internacional abordados com linguagem contemporânea; grandes temas, clubes e personagens são destac</title>
+  </programme>
+  <programme channel="GloboNews.br" start="20261218030000 -0300" stop="20261218040000 -0300">
+    <title lang="pt-BR">Jornal GloboNews - Edição das 3 Horas News Acompanhe os principais fatos que acontecem no Brasil e no Mundo.</title>
   </programme>
   <programme channel="RecordTV.br" start="20261218030000 -0300" stop="20261218040000 -0300">
     <title lang="pt-BR">Palavra Amiga Religious O bispo Edir Macedo leva uma mensagem de fé para as pessoas que precisam de ajuda.</title>
@@ -673,14 +655,8 @@
   <programme channel="CNNBrasil.br" start="20261218033000 -0300" stop="20261218040000 -0300">
     <title lang="pt-BR">Global Perspectives Politics</title>
   </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218033000 -0300" stop="20261218040000 -0300">
-    <title lang="pt-BR">HB Erotic</title>
-  </programme>
   <programme channel="CanalUOL.br" start="20261218033000 -0300" stop="20261218040500 -0300">
     <title lang="pt-BR">UOL Prime News O melhor do jornalismo do UOL no formato de reportagens e documentários exclusivos.</title>
-  </programme>
-  <programme channel="Cancaonova.br" start="20261218033000 -0300" stop="20261218041500 -0300">
-    <title lang="pt-BR">O Amor Vencerá Religious Acompanhe um momento de intercessão pelo Brasil, pelas famílias e por todos que acompanham a Canção Nova. Um convite à oraçã</title>
   </programme>
   <programme channel="BandSports.br" start="20261218033000 -0300" stop="20261218043000 -0300">
     <title lang="pt-BR">BWF BWF Todas as emoções dos eventos de luta livre promovidos pela Brazilian Wrestling Federation.</title>
@@ -724,11 +700,11 @@
   <programme channel="ESPN.br" start="20261218040000 -0300" stop="20261218043000 -0300">
     <title lang="pt-BR">Premier League Stories Sports talk Um panorama completo sobre a Premier League ao redor do mundo. As últimas notícias, entrevistas, curiosidades e hi</title>
   </programme>
+  <programme channel="GloboNews.br" start="20261218040000 -0300" stop="20261218043000 -0300">
+    <title lang="pt-BR">Diálogos com Mario Sergio Conti Talk Mario Sergio Conti entrevista os personagens mais relevantes da política, cultura e outras áreas, sempre com fig</title>
+  </programme>
   <programme channel="RecordTV.br" start="20261218040000 -0300" stop="20261218043000 -0300">
     <title lang="pt-BR">Vício Tem Cura Religious O programa aborda os vários vícios e busca mostrar caminhos para sair deles por meio da religião.</title>
-  </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218040000 -0300" stop="20261218043000 -0300">
-    <title lang="pt-BR">Porn Stars Adults only Acompanhe filmes para lá de salientes com as maiores estrelas da pornografia.</title>
   </programme>
   <programme channel="CNNBrasil.br" start="20261218040000 -0300" stop="20261218050000 -0300">
     <title lang="pt-BR">CNN Newsroom News Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN.</title>
@@ -748,11 +724,11 @@
   <programme channel="VenusTV.br" start="20261218040900 -0300" stop="20261218055000 -0300">
     <title lang="pt-BR">10 Loiras para E...r Adults only / 2016 Veja dez louras quentes e molhadas que esperam um membro para desfrutar, e quando acaba continuam pedindo cad</title>
   </programme>
-  <programme channel="Cancaonova.br" start="20261218041500 -0300" stop="20261218050000 -0300">
-    <title lang="pt-BR">Canção Nova Notícias News As notícias do dia e reportagens com um jornalismo a serviço da vida e da esperança.</title>
-  </programme>
   <programme channel="InvestigacaoDiscovery.br" start="20261218041700 -0300" stop="20261218050100 -0300">
     <title lang="pt-BR">Câmera Crime Temporada 2 Episódio 1 - Perdido no Deserto Steven Begay é um tio amoroso cujos sobrinhos veem como um protetor, mas seu corpo ensanguen</title>
+  </programme>
+  <programme channel="SporTV2.br" start="20261218042000 -0300" stop="20261218052000 -0300">
+    <title lang="pt-BR">Aluron CMC Warta Zawiercie x Campinas Mundial de Clubes de Vôlei Masculino Todas as emoções do torneio que reúne algumas das melhores equipes masculi</title>
   </programme>
   <programme channel="SporTV3.br" start="20261218042000 -0300" stop="20261218062000 -0300">
     <title lang="pt-BR">Décima Quinta Etapa - Bruxelas, Bélgica Diamond League Os principais nomes do atletismo mundial se reúnem em uma série anual de competições disputada</title>
@@ -781,11 +757,11 @@
   <programme channel="ESPN.br" start="20261218043000 -0300" stop="20261218053000 -0300">
     <title lang="pt-BR">Frosinone x Lazio Campeonato Italiano Todas as emoções da Serie A, primeira divisão de futebol masculino entre clubes da Itália. googletag.cmd.push(f</title>
   </programme>
+  <programme channel="GloboNews.br" start="20261218043000 -0300" stop="20261218053000 -0300">
+    <title lang="pt-BR">Jornal das Dez News Aline Midlej e um time de comentaristas apresentam e analisam os bastidores das notícias. Sobre mi.tv A mi.tv é um guia de TV int</title>
+  </programme>
   <programme channel="SextremeBrazil.br" start="20261218043000 -0300" stop="20261218053000 -0300">
     <title lang="pt-BR">Experiências Universitárias Safadas Adults only / 2025 Casais amadores de verdade filmam suas fitas de sexo anal hardcore. Ela está preparando sua po</title>
-  </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218043000 -0300" stop="20261218053000 -0300">
-    <title lang="pt-BR">Abrindo a Rodinha Adults only / 2010 Veja quatro cenas onde essas mocinhas mostram que sabem muito de sexo. googletag.cmd.push(function() { googletag</title>
   </programme>
   <programme channel="DiscoveryChannel.br" start="20261218043200 -0300" stop="20261218051600 -0300">
     <title lang="pt-BR">África Temporada 1 Episódio 2 - A Savana A região diversificada da África Oriental abriga mais mamíferos de grande porte do que qualquer outro lugar</title>
@@ -818,19 +794,16 @@
     <title lang="pt-BR">Estações Temporada 3 Episódio 5 - Estação Cordisburgo A atração apresenta aspectos históricos, patrimoniais, culturais e memórias de personagens que</title>
   </programme>
   <programme channel="BandSports.br" start="20261218050000 -0300" stop="20261218060000 -0300">
-    <title lang="pt-BR">Sétima Etapa: Interlagos, SP - Corridas 2 e 3 Stock Light Competição de velocidade que serve como categoria de acesso à Stock Car Pro Series. googlet</title>
+    <title lang="pt-BR">Sétima Etapa: Interlagos, SP - Corridas 2 e 3 Stock Light Competição de velocidade que serve como categoria de acesso à Stock Car Pro Series. Sobre m</title>
   </programme>
   <programme channel="CNNBrasil.br" start="20261218050000 -0300" stop="20261218060000 -0300">
     <title lang="pt-BR">CNN Newsroom News Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN. googletag.c</title>
-  </programme>
-  <programme channel="Cancaonova.br" start="20261218050000 -0300" stop="20261218060000 -0300">
-    <title lang="pt-BR">Canção Nova Sertaneja Religious O encontro une a rica cultura sertaneja ao carisma da Comunidade Canção Nova, com louvor, testemunhos, pregações, sho</title>
   </programme>
   <programme channel="JovemPanNews.br" start="20261218050000 -0300" stop="20261218060000 -0300">
     <title lang="pt-BR">Documento Jovem Pan Documentary Reportagens especiais e investigativas produzidas pela equipe de jornalismo da Jovem Pan. googletag.cmd.push(function</title>
   </programme>
   <programme channel="RedeTV.br" start="20261218050000 -0300" stop="20261218060000 -0300">
-    <title lang="pt-BR">A Hora do Zap Entertainment Exibição dos vídeos mais divertidos e engraçados da internet. googletag.cmd.push(function() { googletag.display('div-gpt-</title>
+    <title lang="pt-BR">A Hora do Zap Entertainment Exibição dos vídeos mais divertidos e engraçados da internet. Sobre mi.tv A mi.tv é um guia de TV inteligente, com mais d</title>
   </programme>
   <programme channel="SporTV.br" start="20261218050000 -0300" stop="20261218060000 -0300">
     <title lang="pt-BR">Final: Grêmio x Palmeiras Copa do Brasil Equipes de todo o território brasileiro se enfrentam no tradicional mata-mata de futebol masculino de olho n</title>
@@ -839,19 +812,22 @@
     <title lang="pt-BR">Jornal da Cultura News As principais notícias do Brasil e do mundo, sempre com comentários de especialistas. googletag.cmd.push(function() { googleta</title>
   </programme>
   <programme channel="TVCultura.br" start="20261218050000 -0300" stop="20261218063000 -0300">
-    <title lang="pt-BR">Jornal da Cultura News As principais notícias do Brasil e do mundo, sempre com comentários de especialistas. restantes</title>
+    <title lang="pt-BR">Jornal da Cultura News As principais notícias do Brasil e do mundo, sempre com comentários de especialistas.</title>
   </programme>
   <programme channel="CNNBrasil.br" start="20261218050000 -0300" stop="20261218070000 -0300">
-    <title lang="pt-BR">CNN Newsroom News Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN. 29 min rest</title>
+    <title lang="pt-BR">CNN Newsroom News Notícias de última hora e histórias em desenvolvimento, apresentadas por um time de repórteres, ao vivo da sede da CNN. 12 min rest</title>
   </programme>
   <programme channel="JovemPanNews.br" start="20261218050000 -0300" stop="20261218070000 -0300">
-    <title lang="pt-BR">Jornal da Manhã - 1ª Edição News O time de comentaristas da Jovem Pan analisa os principais assuntos do dia. 28 min restantes</title>
+    <title lang="pt-BR">Jornal da Manhã - 1ª Edição News O time de comentaristas da Jovem Pan analisa os principais assuntos do dia. 12 min restantes</title>
   </programme>
   <programme channel="RecordTV.br" start="20261218050000 -0300" stop="20261218070000 -0300">
-    <title lang="pt-BR">Balanço Geral Manhã News O programa apresenta reportagens exclusivas, denúncias e prestação de serviços. 31 min restantes</title>
+    <title lang="pt-BR">Balanço Geral Manhã News O programa apresenta reportagens exclusivas, denúncias e prestação de serviços. 14 min restantes</title>
+  </programme>
+  <programme channel="SporTV2.br" start="20261218050000 -0300" stop="20261218070000 -0300">
+    <title lang="pt-BR">Osasco x Brusque Superliga Feminina de Vôlei Todas as emoções da principal competição de vôlei feminino entre equipes brasileiras. 17 min restantes 0</title>
   </programme>
   <programme channel="RedeTV.br" start="20261218050000 -0300" stop="20261218083000 -0300">
-    <title lang="pt-BR">Igreja Internacional da Graça de Deus Religious Acompanhe a programação da Igreja Universal da Graça de Deus. 2 horas 1 min restantes</title>
+    <title lang="pt-BR">Igreja Internacional da Graça de Deus Religious Acompanhe a programação da Igreja Universal da Graça de Deus. 1 hora 44 min restantes</title>
   </programme>
   <programme channel="InvestigacaoDiscovery.br" start="20261218050100 -0300" stop="20261218052500 -0300">
     <title lang="pt-BR">Sinais de um Psicopata Temporada 4 Episódio 5 - Eu Sabia que Ela Morava Sozinha A polícia de Burlington recebe um chamado denunciando que um homem ma</title>
@@ -890,13 +866,13 @@
     <title lang="pt-BR">Tô de Graça Temporada 2 Episódio 16 - Descarga Pesada Pablo, o filho bandido de Graça, chega cheio de eletrodomésticos, alegando ter recebido um indu</title>
   </programme>
   <programme channel="Band.br" start="20261218053000 -0300" stop="20261218063000 -0300">
-    <title lang="pt-BR">Pura Pesca Fishing Dicas, técnicas, materiais, tutoriais e informações sobre operações de pesca por todo o mundo. googletag.cmd.push(function() { goo</title>
+    <title lang="pt-BR">Pura Pesca Fishing Dicas, técnicas, materiais, tutoriais e informações sobre operações de pesca por todo o mundo. Sobre mi.tv A mi.tv é um guia de TV</title>
   </programme>
   <programme channel="BandPiaui.br" start="20261218053000 -0300" stop="20261218063000 -0300">
     <title lang="pt-BR">Pura Pesca Fishing Dicas, técnicas, materiais, tutoriais e informações sobre operações de pesca por todo o mundo. googletag.cmd.push(function() { goo</title>
   </programme>
   <programme channel="SporTV.br" start="20261218053000 -0300" stop="20261218063000 -0300">
-    <title lang="pt-BR">Supercopa de Futebol Sub-17, Final: Corinthians x Athletico-PR Futebol Todas as emoções das partidas do esporte mais popular do planeta. 4 min restan</title>
+    <title lang="pt-BR">Supercopa de Futebol Sub-17, Final: Corinthians x Athletico-PR Futebol Todas as emoções das partidas do esporte mais popular do planeta.</title>
   </programme>
   <programme channel="TVBrasil.br" start="20261218053000 -0300" stop="20261218063000 -0300">
     <title lang="pt-BR">Brasil Sobre Duas Rodas Documentary A espetacular chapada dos veadeiros, interior do estado de Goiás. Vamos rodar pelos belos contornos do relevo do</title>
@@ -920,7 +896,7 @@
     <title lang="pt-BR">Hollywood One on One Talk Hollywood celebrities give insight into their personal and professional lives, and open up about upcoming projects. googlet</title>
   </programme>
   <programme channel="Space.br" start="20261218054600 -0300" stop="20261218064600 -0300">
-    <title lang="pt-BR">Hollywood One on One Talk Hollywood celebrities give insight into their personal and professional lives, and open up about upcoming projects. googlet</title>
+    <title lang="pt-BR">Hollywood One on One Talk Hollywood celebrities give insight into their personal and professional lives, and open up about upcoming projects. Sobre m</title>
   </programme>
   <programme channel="VenusTV.br" start="20261218055000 -0300" stop="20261218065000 -0300">
     <title lang="pt-BR">Adicta al porno Adults only Muitas latinas são diretas. Se gostam de alguém, elas dão. E aqui, todos amam mulheres decididas. googletag.cmd.push(func</title>
@@ -937,14 +913,11 @@
   <programme channel="CanalUOL.br" start="20261218060000 -0300" stop="20261218063000 -0300">
     <title lang="pt-BR">Desculpa Alguma Coisa Talk A escritora e roteirista Tati Bernardi instiga os entrevistados, com toda sua irreverência, a dizer tudo o que nunca falar</title>
   </programme>
-  <programme channel="Cancaonova.br" start="20261218060000 -0300" stop="20261218063000 -0300">
-    <title lang="pt-BR">Terço Mariano Religious Acompanhe as rezas do Terço Mariano com o Padre Reginaldo Manzotti. 11 min restantes</title>
+  <programme channel="GloboNews.br" start="20261218060000 -0300" stop="20261218063000 -0300">
+    <title lang="pt-BR">Jornal GloboNews - Edição das 6 Horas News As principais notícias, agenda política, previsão do tempo e informações para ficar bem-informado.</title>
   </programme>
   <programme channel="TVBrasil.br" start="20261218060000 -0300" stop="20261218063000 -0300">
     <title lang="pt-BR">Olhar Independente Temporada 4 Episódio 51 A exibição e a análise crítica de obras audiovisuais produzidas na Região Nordeste. A atração estabelece u</title>
-  </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218060000 -0300" stop="20261218063000 -0300">
-    <title lang="pt-BR">Chama no Privé Erotic Aborda os desafios dos relacionamentos e da sexualidade. Com bom humor e respeito, o programa reúne personalidades para compart</title>
   </programme>
   <programme channel="InvestigacaoDiscovery.br" start="20261218060000 -0300" stop="20261218063500 -0300">
     <title lang="pt-BR">Sinais de um Psicopata Temporada 5 Episódio 4 - Pecados do Passado Após ser condenado pelo assassinato brutal de sua esposa, um presidiário da Flórid</title>
@@ -953,7 +926,7 @@
     <title lang="pt-BR">Construções no Alasca Temporada 11 Episódio 6 - Preciso de Cinco Mãos A construção de Paige e Cody é interrompida por falta de mão de obra. O alicerc</title>
   </programme>
   <programme channel="BandSports.br" start="20261218060000 -0300" stop="20261218070000 -0300">
-    <title lang="pt-BR">SailGP Final da temporada em Abu Dhabi: as melhores equipes disputam a vitória decisiva no Mubadala SailGP. 39 min restantes</title>
+    <title lang="pt-BR">SailGP Final da temporada em Abu Dhabi: as melhores equipes disputam a vitória decisiva no Mubadala SailGP. 22 min restantes</title>
   </programme>
   <programme channel="ESPN2.br" start="20261218060000 -0300" stop="20261218070000 -0300">
     <title lang="pt-BR">SportsCenter Os principais fatos do mundo esportivo, com as imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião</title>
@@ -986,70 +959,67 @@
     <title lang="pt-BR">Sherlock - A Paródia XXX Adults only / 2016 Sherlock Holmes, o famoso e inteligente detetive londrino, usa seus poderes de sedução para investigar os</title>
   </programme>
   <programme channel="Playboy.br" start="20261218060000 -0300" stop="20261218073000 -0300">
-    <title lang="pt-BR">Anal a Três Adults only / 2013 Chegou a hora do batismo e ninguém melhor do que um amigo para garantir o prazer. 56 min restantes</title>
+    <title lang="pt-BR">Anal a Três Adults only / 2013 Chegou a hora do batismo e ninguém melhor do que um amigo para garantir o prazer. 40 min restantes</title>
   </programme>
   <programme channel="PlayboyHD.br" start="20261218060000 -0300" stop="20261218073000 -0300">
-    <title lang="pt-BR">Anal a Três Adults only / 2013 Chegou a hora do batismo e ninguém melhor do que um amigo para garantir o prazer. 56 min restantes</title>
+    <title lang="pt-BR">Anal a Três Adults only / 2013 Chegou a hora do batismo e ninguém melhor do que um amigo para garantir o prazer. 40 min restantes</title>
   </programme>
   <programme channel="SextremeBrazil.br" start="20261218060000 -0300" stop="20261218073000 -0300">
-    <title lang="pt-BR">Histórias Selvagens de Sexo Trans em Família Adults only / 2025 Nestas aventuras sexuais, há sempre muito prazer e divertimento. 1 hora 10 min restan</title>
+    <title lang="pt-BR">Histórias Selvagens de Sexo Trans em Família Adults only / 2025 Nestas aventuras sexuais, há sempre muito prazer e divertimento. 53 min restantes 07:</title>
   </programme>
   <programme channel="Band.br" start="20261218060000 -0300" stop="20261218080000 -0300">
-    <title lang="pt-BR">Bandnews Hoje News Um jornal pensado para quem desperta conectado aos acontecimentos que movimentam o Brasil e o mundo. 1 hora 33 min restantes</title>
+    <title lang="pt-BR">Bandnews Hoje News Um jornal pensado para quem desperta conectado aos acontecimentos que movimentam o Brasil e o mundo. 1 hora 15 min restantes</title>
   </programme>
   <programme channel="BandPiaui.br" start="20261218060000 -0300" stop="20261218080000 -0300">
-    <title lang="pt-BR">Bandnews Hoje News Um jornal pensado para quem desperta conectado aos acontecimentos que movimentam o Brasil e o mundo. 1 hora 41 min restantes</title>
+    <title lang="pt-BR">Bandnews Hoje News Um jornal pensado para quem desperta conectado aos acontecimentos que movimentam o Brasil e o mundo. 1 hora 24 min restantes</title>
   </programme>
   <programme channel="ESPN.br" start="20261218060000 -0300" stop="20261218080000 -0300">
-    <title lang="pt-BR">Lazio x Roma Campeonato Italiano Todas as emoções da Serie A, primeira divisão de futebol masculino entre clubes da Itália. 1 hora 39 min restantes 0</title>
+    <title lang="pt-BR">Lazio x Roma Campeonato Italiano Todas as emoções da Serie A, primeira divisão de futebol masculino entre clubes da Itália. 1 hora 22 min restantes 0</title>
   </programme>
   <programme channel="MeioNorte.br" start="20261218060000 -0300" stop="20261218080000 -0300">
-    <title lang="pt-BR">Bom Dia Meio Norte News Acompanhe notícias sobre política, economia, negócios, esportes e muito mais. 1 hora 27 min restantes</title>
+    <title lang="pt-BR">Bom Dia Meio Norte News Acompanhe notícias sobre política, economia, negócios, esportes e muito mais. 1 hora 10 min restantes</title>
   </programme>
   <programme channel="MeioNorteHD.br" start="20261218060000 -0300" stop="20261218080000 -0300">
-    <title lang="pt-BR">Bom Dia Meio Norte News Acompanhe notícias sobre política, economia, negócios, esportes e muito mais. 1 hora 27 min restantes</title>
+    <title lang="pt-BR">Bom Dia Meio Norte News Acompanhe notícias sobre política, economia, negócios, esportes e muito mais. 1 hora 10 min restantes</title>
   </programme>
   <programme channel="SBTNews.br" start="20261218060000 -0300" stop="20261218080000 -0300">
-    <title lang="pt-BR">News Primeira Edição News Resumo das principais notícias nacionais e internacionais para o início da manhã. 1 hora 28 min restantes</title>
+    <title lang="pt-BR">News Primeira Edição News Resumo das principais notícias nacionais e internacionais para o início da manhã. 1 hora 11 min restantes</title>
   </programme>
   <programme channel="GloboSP.br" start="20261218060000 -0300" stop="20261218083000 -0300">
     <title lang="pt-BR">Bom Dia SP News As primeiras notícias do estado nas manhãs com informações sobre os fatos mais importantes do dia, entrevistas, acontecimentos, previ</title>
   </programme>
   <programme channel="RedeGloboTeresina.br" start="20261218060000 -0300" stop="20261218083000 -0300">
-    <title lang="pt-BR">Bom Dia PI News As últimas notícias de Teresina e de todo o estado do Piauí. 1 hora 56 min restantes</title>
+    <title lang="pt-BR">Bom Dia PI News As últimas notícias de Teresina e de todo o estado do Piauí. 1 hora 40 min restantes</title>
   </programme>
   <programme channel="SBT.br" start="20261218060000 -0300" stop="20261218083000 -0300">
-    <title lang="pt-BR">Se Liga Brasil News Um telejornal que traz as principais notícias do Brasil, notícias policiais e os temas que repercutem nas redes sociais. 2 horas</title>
+    <title lang="pt-BR">Se Liga Brasil News Um telejornal que traz as principais notícias do Brasil, notícias policiais e os temas que repercutem nas redes sociais. 1 hora 4</title>
   </programme>
   <programme channel="SBTPiaui.br" start="20261218060000 -0300" stop="20261218083000 -0300">
-    <title lang="pt-BR">Se Liga Brasil News Um telejornal que traz as principais notícias do Brasil, notícias policiais e os temas que repercutem nas redes sociais. 1 hora 5</title>
+    <title lang="pt-BR">Se Liga Brasil News Um telejornal que traz as principais notícias do Brasil, notícias policiais e os temas que repercutem nas redes sociais. 1 hora 4</title>
   </programme>
   <programme channel="TVAlvoradaDoSul.br" start="20261218060000 -0300" stop="20261218083000 -0300">
-    <title lang="pt-BR">Bom Dia PI News As últimas notícias de Teresina e de todo o estado do Piauí. 1 hora 57 min restantes</title>
+    <title lang="pt-BR">Bom Dia PI News As últimas notícias de Teresina e de todo o estado do Piauí. 1 hora 40 min restantes</title>
   </programme>
   <programme channel="TVCidadeVerde.br" start="20261218060000 -0300" stop="20261218083000 -0300">
-    <title lang="pt-BR">Se Liga Brasil News Um telejornal que traz as principais notícias do Brasil, notícias policiais e os temas que repercutem nas redes sociais. 2 horas</title>
+    <title lang="pt-BR">Se Liga Brasil News Um telejornal que traz as principais notícias do Brasil, notícias policiais e os temas que repercutem nas redes sociais. 1 hora 5</title>
   </programme>
   <programme channel="TVClube.br" start="20261218060000 -0300" stop="20261218083000 -0300">
-    <title lang="pt-BR">Bom Dia PI News As últimas notícias de Teresina e de todo o estado do Piauí. 2 horas 11 min restantes</title>
-  </programme>
-  <programme channel="GETV.br" start="20261218060000 -0300" stop="20261218100000 -0300">
-    <title lang="pt-BR">GE TV Special 3 horas 37 min restantes</title>
+    <title lang="pt-BR">Bom Dia PI News As últimas notícias de Teresina e de todo o estado do Piauí. 1 hora 55 min restantes</title>
   </programme>
   <programme channel="Premiere2.br" start="20261218060000 -0300" stop="20261218140000 -0300">
-    <title lang="pt-BR">Premiere 2 Acompanhe a programação pay-per-view. 7 horas 36 min restantes</title>
+    <title lang="pt-BR">Premiere 2 Acompanhe a programação pay-per-view. 7 horas 19 min restantes</title>
   </programme>
   <programme channel="Premiere3.br" start="20261218060000 -0300" stop="20261218140000 -0300">
-    <title lang="pt-BR">Premiere 3 Acompanhe a programação pay-per-view. 7 horas 36 min restantes</title>
+    <title lang="pt-BR">Premiere 3 Acompanhe a programação pay-per-view. 7 horas 18 min restantes</title>
   </programme>
   <programme channel="Premiere4.br" start="20261218060000 -0300" stop="20261218140000 -0300">
-    <title lang="pt-BR">Premiere 4 Acompanhe a programação pay-per-view. 7 horas 36 min restantes</title>
+    <title lang="pt-BR">Premiere 4 Acompanhe a programação pay-per-view. 7 horas 18 min restantes</title>
   </programme>
   <programme channel="Premiere6.br" start="20261218060000 -0300" stop="20261218140000 -0300">
-    <title lang="pt-BR">Premiere 6 Acompanhe a programação pay-per-view. 7 horas 35 min restantes</title>
+    <title lang="pt-BR">Premiere 6 Acompanhe a programação pay-per-view. 7 horas 18 min restantes</title>
   </programme>
   <programme channel="Premiere7.br" start="20261218060000 -0300" stop="20261218140000 -0300">
-    <title lang="pt-BR">Premiere 7 Acompanhe a programação pay-per-view. 7 horas 35 min restantes</title>
+    <title lang="pt-BR">Premiere 7 Acompanhe a programação pay-per-view. 7 horas 18 min restantes</title>
   </programme>
   <programme channel="tv.assembleia.piaui.br" start="20261218060000 -0300" stop="20261219060000 -0300">
     <title lang="pt-BR">– PROGRAMAÇÃO LIVRE DOMINGO</title>
@@ -1085,7 +1055,7 @@
     <title lang="pt-BR">A Força do Querer Soap Caio é convidado para dar palestra. Após alta, Ruy vai pra casa com Amaro. Dantas avisa a Cibele do acidente de Ruy. Rubinho r</title>
   </programme>
   <programme channel="TVAntena10.br" start="20261218061000 -0300" stop="20261218070000 -0300">
-    <title lang="pt-BR">Piauí no Ar News Denúncias da comunidade, operações policiais e as últimas notícias do estado do Piauí. 41 min restantes</title>
+    <title lang="pt-BR">Piauí no Ar News Denúncias da comunidade, operações policiais e as últimas notícias do estado do Piauí. 24 min restantes</title>
   </programme>
   <programme channel="SexyHot.br" start="20261218061600 -0300" stop="20261218071500 -0300">
     <title lang="pt-BR">O Diário de Michely Adults only / 2023 Michely Cinturinha mostra que é a favorita por um motivo: ser especialista no que faz, tanto com um casal quan</title>
@@ -1096,23 +1066,20 @@
   <programme channel="Space.br" start="20261218062800 -0300" stop="20261218071300 -0300">
     <title lang="pt-BR">CSI Investigação Criminal Temporada 6 Episódio 14 - Assassino A equipe CSI investiga duas mortes ligadas ao mesmo suspeito e a evidência começa a coi</title>
   </programme>
-  <programme channel="Cancaonova.br" start="20261218063000 -0300" stop="20261218063700 -0300">
-    <title lang="pt-BR">Caminhos de Unidade Religious O cardeal arcebispo emérito de Aracaju, dom José Palmeira Lessa, apresenta a meditação da palavra de Deus a partir da l</title>
-  </programme>
   <programme channel="TVBrasil.br" start="20261218063000 -0300" stop="20261218070000 -0300">
-    <title lang="pt-BR">Bem Viver Debate Um programa com informações e debates que visam melhorar a qualidade de vida.</title>
+    <title lang="pt-BR">Bem Viver Debate Um programa com informações e debates que visam melhorar a qualidade de vida. 13 min restantes</title>
   </programme>
   <programme channel="TVCultura.br" start="20261218063000 -0300" stop="20261218070000 -0300">
     <title lang="pt-BR">Opinião Interview Os principais fatos da política e do cotidiano da região de Cuiabá, em debates onde se discute temas polêmicos com a participação d</title>
   </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218063000 -0300" stop="20261218070000 -0300">
-    <title lang="pt-BR">Festa do Pijama Adults only / 2017 Entre para a noitada mais excitante da história do cinema adulto. As garotas mais quentes vão te dar prazer como n</title>
-  </programme>
   <programme channel="SporTV.br" start="20261218063000 -0300" stop="20261218073000 -0300">
-    <title lang="pt-BR">Supercopa de Futebol Sub-20, Final: Vasco x Atlético-MG Futebol Todas as emoções das partidas do esporte mais popular do planeta.</title>
+    <title lang="pt-BR">Supercopa de Futebol Sub-20, Final: Vasco x Atlético-MG Futebol Todas as emoções das partidas do esporte mais popular do planeta. 47 min restantes 07</title>
+  </programme>
+  <programme channel="GloboNews.br" start="20261218063000 -0300" stop="20261218082500 -0300">
+    <title lang="pt-BR">GloboNews em Ponto News Mônica Waldvogel e Nilson Klava apresentam as principais notícias e informações da manhã. 1 hora 37 min restantes</title>
   </programme>
   <programme channel="CanalUOL.br" start="20261218063000 -0300" stop="20261218083000 -0300">
-    <title lang="pt-BR">Sporting x Atlético (POR) Taça de Portugal Todas as emoções da principal competição masculina em formato mata-mata do futebol português. 1 hora 59 mi</title>
+    <title lang="pt-BR">Sporting x Atlético (POR) Taça de Portugal Todas as emoções da principal competição masculina em formato mata-mata do futebol português. 1 hora 42 mi</title>
   </programme>
   <programme channel="Multishow.br" start="20261218063100 -0300" stop="20261218070000 -0300">
     <title lang="pt-BR">Os Suburbanos Temporada 5 Episódio 13 - Tatau Jefinho, morador do subúrbio carioca, trabalha fazendo lotação em uma van e sonha em ser famoso. Apaixo</title>
@@ -1120,14 +1087,8 @@
   <programme channel="InvestigacaoDiscovery.br" start="20261218063500 -0300" stop="20261218071800 -0300">
     <title lang="pt-BR">DNA Criminoso Temporada 3 Episódio 2 - Os Monstros do Quarteirão Por anos, moradores de um subúrbio de Indianápolis eram cautelosos com a família Ree</title>
   </programme>
-  <programme channel="Cancaonova.br" start="20261218063700 -0300" stop="20261218065400 -0300">
-    <title lang="pt-BR">A Bíblia no Meu Dia a Dia Religious Padre Roger Luís incentiva fiéis a se aprofundarem na palavra de Deus.</title>
-  </programme>
   <programme channel="DiscoveryChannel.br" start="20261218064000 -0300" stop="20261218072800 -0300">
     <title lang="pt-BR">Febre do Ouro - Freddy Dodge ao Resgate Temporada 1 Episódio 4 - Força Jovem No Oregon, o jovem Jagger e seus irmãos mais novos sonham poder ter sua</title>
-  </programme>
-  <programme channel="Cancaonova.br" start="20261218065400 -0300" stop="20261218070000 -0300">
-    <title lang="pt-BR">Palavra de Vida Eterna Religious Dom Aberto Taveira, arcebispo de Belém do Pará, leva fiéis a experimentarem a graça da palavra de Deus, que renova v</title>
   </programme>
   <programme channel="RecordTV.br" start="20261218070000 -0300" stop="20261218070500 -0300">
     <title lang="pt-BR">Jornal da Record - 24h News O boletim informativo com últimas notícias do Brasil e do mundo.</title>
@@ -1141,14 +1102,8 @@
   <programme channel="TVCultura.br" start="20261218070000 -0300" stop="20261218071500 -0300">
     <title lang="pt-BR">Peppa Pig Children Na escolinha, Madame Gazela ensina jogos divertidos com papel a Peppa e seus amigos. Com uma folha, ela transforma um chapéu em um</title>
   </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218070000 -0300" stop="20261218073000 -0300">
-    <title lang="pt-BR">Celebridades Adults only Saiba tudo sobre os famosos que decidiram se aventurar no universo pornô.</title>
-  </programme>
   <programme channel="tv.assembleia.piaui.br" start="20261218070000 -0300" stop="20261218073000 -0300">
     <title lang="pt-BR">- PIAUÍ QUE PRODUZ - INÉDITO</title>
-  </programme>
-  <programme channel="Cancaonova.br" start="20261218070000 -0300" stop="20261218074700 -0300">
-    <title lang="pt-BR">Santa Missa Religious Acompanhe a celebração da santa missa em João Pessoa.</title>
   </programme>
   <programme channel="CNNBrasil.br" start="20261218070000 -0300" stop="20261218080000 -0300">
     <title lang="pt-BR">CNN Headline Express News As principais manchetes e as notícias mais comentadas, com atualizações durante todo o dia.</title>
@@ -1164,6 +1119,9 @@
   </programme>
   <programme channel="BandSports.br" start="20261218070000 -0300" stop="20261218083000 -0300">
     <title lang="pt-BR">Encontro de Craques O programa recebe convidados do mundo esportivo e celebridades para uma conversa bem-humorada cheia de conteúdo, histórias e tema</title>
+  </programme>
+  <programme channel="SporTV2.br" start="20261218070000 -0300" stop="20261218090000 -0300">
+    <title lang="pt-BR">Norde Vôlei x Praia Clube/Uberlândia Superliga Masculina de Vôlei Todas as emoções da principal competição de vôlei masculino entre equipes brasileir</title>
   </programme>
   <programme channel="JovemPanNews.br" start="20261218070000 -0300" stop="20261218100000 -0300">
     <title lang="pt-BR">Jornal da Manhã - 2ª Edição News O time de comentaristas da Jovem Pan analisa os principais assuntos do dia.</title>
@@ -1219,9 +1177,6 @@
   <programme channel="PlayboyHD.br" start="20261218073000 -0300" stop="20261218075400 -0300">
     <title lang="pt-BR">Just the Girls Temporada 5 Episódio 4 Homens não estão convidados para este encontro feminino com o prazer.</title>
   </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218073000 -0300" stop="20261218080000 -0300">
-    <title lang="pt-BR">Carona do Ted Adults only Se tudo pode acontecer entre quatro paredes, também pode sobre quatro rodas. Seguindo a onda das startups de mobilidade urb</title>
-  </programme>
   <programme channel="tv.assembleia.piaui.br" start="20261218073000 -0300" stop="20261218080000 -0300">
     <title lang="pt-BR">- MATUTANDO - REPRISE</title>
   </programme>
@@ -1242,9 +1197,6 @@
   </programme>
   <programme channel="TVCultura.br" start="20261218074500 -0300" stop="20261218075500 -0300">
     <title lang="pt-BR">Turbossauros Children Dinossauros capazes de se transformar em máquinas potentes ajudam seus amigos Katie e Peter a resolver problemas grandes e pequ</title>
-  </programme>
-  <programme channel="Cancaonova.br" start="20261218074700 -0300" stop="20261218080000 -0300">
-    <title lang="pt-BR">Pai das Misericórdias Religious Discussões sobre diversos temas que ajudam na caminhada para a santidade, apresentando a espiritualidade e devoção ao</title>
   </programme>
   <programme channel="TNT.br" start="20261218074700 -0300" stop="20261218091500 -0300">
     <title lang="pt-BR">Pets - A Vida Secreta dos Bichos Children / 2016 Max, um cão da raça terrier, precisa aprender a conviver com Duke, o novo cão do seu dono. Os dois a</title>
@@ -1282,9 +1234,6 @@
   <programme channel="SBTNews.br" start="20261218080000 -0300" stop="20261218083000 -0300">
     <title lang="pt-BR">Jornal do Boris Newsmagazine Boris Casoy faz análises sobre tudo que acontece no universo da política, economia e esporte, passando pelos principais</title>
   </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218080000 -0300" stop="20261218083000 -0300">
-    <title lang="pt-BR">HB Erotic</title>
-  </programme>
   <programme channel="TVAntena10.br" start="20261218080000 -0300" stop="20261218084000 -0300">
     <title lang="pt-BR">Piauí no Ar News Denúncias da comunidade, operações policiais e as últimas notícias do estado do Piauí.</title>
   </programme>
@@ -1302,9 +1251,6 @@
   </programme>
   <programme channel="tv.assembleia.piaui.br" start="20261218080000 -0300" stop="20261218090000 -0300">
     <title lang="pt-BR">- JORNAL BOM DIA ASSEMBLEIA – REPRISE</title>
-  </programme>
-  <programme channel="Cancaonova.br" start="20261218080000 -0300" stop="20261218093000 -0300">
-    <title lang="pt-BR">Sorrindo pra Vida Religious Junte-se a um grupo diário de oração, música e meditação da palavra de Deus.</title>
   </programme>
   <programme channel="MeioNorte.br" start="20261218080000 -0300" stop="20261218100500 -0300">
     <title lang="pt-BR">Central Meio Norte News Programa traz análises da política piauiense e nacional, com participação de comentaristas.</title>
@@ -1339,6 +1285,9 @@
   <programme channel="PlayboyHD.br" start="20261218081800 -0300" stop="20261218084200 -0300">
     <title lang="pt-BR">Amateur Temporada 1 Episódio 2 A chefe de Esteban dá uma de incerta no fim do expediente e sedutoramente exige uma hora extra para que ele corrija um</title>
   </programme>
+  <programme channel="GloboNews.br" start="20261218082500 -0300" stop="20261218110000 -0300">
+    <title lang="pt-BR">GloboNews Radar News O GloboNews Radar oferece uma análise acurada e perspicaz dos principais acontecimentos do dia. Os especialistas falam sobre pol</title>
+  </programme>
   <programme channel="TVBrasil.br" start="20261218082700 -0300" stop="20261218083200 -0300">
     <title lang="pt-BR">Mundo Bita - Bita e o Nosso Mundo Temporada 1 Episódio 5 - Meu, Seu, Nosso Confira 12 clipes musicais que trazem um pouquinho do que está ao redor da</title>
   </programme>
@@ -1356,9 +1305,6 @@
   </programme>
   <programme channel="BandSports.br" start="20261218083000 -0300" stop="20261218090000 -0300">
     <title lang="pt-BR">BandSports News As notícias esportivas mais relevantes do Brasil e do mundo.</title>
-  </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218083000 -0300" stop="20261218090000 -0300">
-    <title lang="pt-BR">Porn Stars Adults only Acompanhe filmes para lá de salientes com as maiores estrelas da pornografia.</title>
   </programme>
   <programme channel="GloboSP.br" start="20261218083000 -0300" stop="20261218093000 -0300">
     <title lang="pt-BR">Bom Dia Brasil News A cobertura de notícias do Brasil e do mundo com comentários sobre política, economia, esportes e gastronomia.</title>
@@ -1453,9 +1399,6 @@
   <programme channel="ESPN.br" start="20261218090000 -0300" stop="20261218093000 -0300">
     <title lang="pt-BR">Liga dos Campeões Feminina da UEFA Acompanhe destaques da principal competição de futebol feminino entre clubes da Europa.</title>
   </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218090000 -0300" stop="20261218093000 -0300">
-    <title lang="pt-BR">Sadira Hotwife: Natal Adults only Todo mundo gosta dessa época de clima de Natal ao imaginar uma transa com Sadira Hotwife.</title>
-  </programme>
   <programme channel="tv.assembleia.piaui.br" start="20261218090000 -0300" stop="20261218093000 -0300">
     <title lang="pt-BR">- PIAUÍ CHEIO DE GRAÇA - REPRISE</title>
   </programme>
@@ -1470,6 +1413,9 @@
   </programme>
   <programme channel="BandPiaui.br" start="20261218090000 -0300" stop="20261218110000 -0300">
     <title lang="pt-BR">Bora Brasil News Acompanhe as principais informações do Brasil e do mundo com leveza, interatividade e credibilidade.</title>
+  </programme>
+  <programme channel="SporTV2.br" start="20261218090000 -0300" stop="20261218110000 -0300">
+    <title lang="pt-BR">Aluron CMC Warta Zawiercie x Campinas Mundial de Clubes de Vôlei Masculino Todas as emoções do torneio que reúne algumas das melhores equipes masculi</title>
   </programme>
   <programme channel="ESPN2.br" start="20261218090000 -0300" stop="20261218113000 -0300">
     <title lang="pt-BR">New Jersey Devils x Toronto Maple Leafs NHL Acompanhe as partidas da principal liga de hóquei no gelo do mundo, com equipes dos EUA e do Canadá. 11:3</title>
@@ -1519,9 +1465,6 @@
   <programme channel="Space.br" start="20261218092900 -0300" stop="20261218101500 -0300">
     <title lang="pt-BR">CSI Investigação Criminal Temporada 6 Episódio 22 - Chegou a Sua Hora A equipe CSI tenta descobrir a verdade por trás da morte de um jogador. A suspe</title>
   </programme>
-  <programme channel="Cancaonova.br" start="20261218093000 -0300" stop="20261218100000 -0300">
-    <title lang="pt-BR">Canção Nova Notícias News As notícias do dia e reportagens com um jornalismo a serviço da vida e da esperança.</title>
-  </programme>
   <programme channel="RedeTV.br" start="20261218093000 -0300" stop="20261218100000 -0300">
     <title lang="pt-BR">RedeTV! Notícias - 1ª Edição News Telejornal com as principais notícias do Brasil e do mundo.</title>
   </programme>
@@ -1542,9 +1485,6 @@
   </programme>
   <programme channel="TVClube.br" start="20261218093000 -0300" stop="20261218103500 -0300">
     <title lang="pt-BR">Encontro com Patrícia Poeta Entertainment O programa é uma mistura de jornalismo, informação, humor e música. Com a participação de comentaristas, jo</title>
-  </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218093000 -0300" stop="20261218110000 -0300">
-    <title lang="pt-BR">Fábio Gump - O C... da História Adults only / 2015 Ele é um verdadeiro contador de histórias. Vem sempre com aquele papinho mole de ser corredor, do</title>
   </programme>
   <programme channel="TVBrasil.br" start="20261218093200 -0300" stop="20261218093600 -0300">
     <title lang="pt-BR">Tubarão Martelo e os Habitantes do Fundo do Mar Temporada 1 Episódio 11 - TUBARÃO-BALEIA De maneira lúdica, divertida e educativa, o programa ensina</title>
@@ -1594,9 +1534,6 @@
   <programme channel="PlayboyHD.br" start="20261218095700 -0300" stop="20261218112700 -0300">
     <title lang="pt-BR">DD Teens Pounded Adults only Gatinhas excitantes estão usando seus seios poderosos para atrair todos os membros possíveis.</title>
   </programme>
-  <programme channel="Cancaonova.br" start="20261218100000 -0300" stop="20261218103000 -0300">
-    <title lang="pt-BR">Cantinho da Criança Children Acompanhe histórias de evangelização para crianças apresentadas de forma divertida e inteligente, com vários personagens</title>
-  </programme>
   <programme channel="RedeTV.br" start="20261218100000 -0300" stop="20261218103000 -0300">
     <title lang="pt-BR">RedeTV! Notícias - 1ª Edição News Telejornal com as principais notícias do Brasil e do mundo.</title>
   </programme>
@@ -1611,9 +1548,6 @@
   </programme>
   <programme channel="CanalUOL.br" start="20261218100000 -0300" stop="20261218130000 -0300">
     <title lang="pt-BR">UOL News - 1ª Edição News Fabíola Cidral e Diego Sarza trazem as notícias mais importantes do Brasil e do mundo em tempo real, com análises sobre os</title>
-  </programme>
-  <programme channel="GETV.br" start="20261218100000 -0300" stop="20261218140000 -0300">
-    <title lang="pt-BR">GE TV Special</title>
   </programme>
   <programme channel="TVBrasil.br" start="20261218100100 -0300" stop="20261218100400 -0300">
     <title lang="pt-BR">Educadinho Temporada 1 Episódio 9 - Como É Bom Ajudar Com espírito natalino, um pagodinho retrata a importância de doar, ajudar e fazer o bem.</title>
@@ -1678,9 +1612,6 @@
   <programme channel="tv.assembleia.piaui.br" start="20261218103000 -0300" stop="20261218110000 -0300">
     <title lang="pt-BR">- VER OUVIR E SENTIR - REPRISE</title>
   </programme>
-  <programme channel="Cancaonova.br" start="20261218103000 -0300" stop="20261218120000 -0300">
-    <title lang="pt-BR">O Amor Vencerá Religious Acompanhe um momento de intercessão pelo Brasil, pelas famílias e por todos que acompanham a Canção Nova. Um convite à oraçã</title>
-  </programme>
   <programme channel="ESPN.br" start="20261218103000 -0300" stop="20261218120000 -0300">
     <title lang="pt-BR">SportsCenter Os principais fatos do mundo esportivo, com as imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião</title>
   </programme>
@@ -1735,9 +1666,6 @@
   <programme channel="TVCultura.br" start="20261218110000 -0300" stop="20261218111000 -0300">
     <title lang="pt-BR">Gildo Children As aventuras diárias do curioso e corajoso menino elefante Gildo.</title>
   </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218110000 -0300" stop="20261218113000 -0300">
-    <title lang="pt-BR">Sadira Hotwife: Gloryhole Adults only Muito sexo oral e prazer. Sadira Hotwife quer se divertir e mostrar do que gosta.</title>
-  </programme>
   <programme channel="CNNBrasil.br" start="20261218110000 -0300" stop="20261218114500 -0300">
     <title lang="pt-BR">Connect the World News O programa leva o telespectador a uma jornada que atravessa continentes e vai além das manchetes, incluindo histórias que estã</title>
   </programme>
@@ -1761,6 +1689,12 @@
   </programme>
   <programme channel="tv.assembleia.piaui.br" start="20261218110000 -0300" stop="20261218123000 -0300">
     <title lang="pt-BR">- PAUTA CULTURAL - AO VIVO</title>
+  </programme>
+  <programme channel="GloboNews.br" start="20261218110000 -0300" stop="20261218130000 -0300">
+    <title lang="pt-BR">Conexão Globonews News Leilane Neubarth, Camila Bomfim e Rafael Colombo trazem as notícias do dia com um olhar único.</title>
+  </programme>
+  <programme channel="SporTV2.br" start="20261218110000 -0300" stop="20261218130000 -0300">
+    <title lang="pt-BR">Minas x São José Superliga Masculina de Vôlei Todas as emoções da principal competição de vôlei masculino entre equipes brasileiras.</title>
   </programme>
   <programme channel="SBTNews.br" start="20261218110000 -0300" stop="20261218133000 -0300">
     <title lang="pt-BR">Radar News News Cobertura e análises sobre política, economia e tensões geopolíticas.</title>
@@ -1806,9 +1740,6 @@
   </programme>
   <programme channel="TVBrasil.br" start="20261218112800 -0300" stop="20261218114100 -0300">
     <title lang="pt-BR">Júlio e Verne - Os Irmãos Gemiais Children Robinho é inteligente, mas tem medo de fazer sua primeira prova. Júlio, Verne e Soneca o levam para conhec</title>
-  </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218113000 -0300" stop="20261218120000 -0300">
-    <title lang="pt-BR">Celebridades Adults only Saiba tudo sobre os famosos que decidiram se aventurar no universo pornô.</title>
   </programme>
   <programme channel="ESPN2.br" start="20261218113000 -0300" stop="20261218133000 -0300">
     <title lang="pt-BR">Real Ávila CF x Real Madrid Copa do Rei</title>
@@ -1876,9 +1807,6 @@
   <programme channel="BandPiaui.br" start="20261218120000 -0300" stop="20261218123000 -0300">
     <title lang="pt-BR">Jogo Aberto - Piauí Sports talk Acompanhe as principais notícias do esporte no estado do Piauí e no Brasil.</title>
   </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218120000 -0300" stop="20261218123000 -0300">
-    <title lang="pt-BR">Carona do Ted Adults only Se tudo pode acontecer entre quatro paredes, também pode sobre quatro rodas. Seguindo a onda das startups de mobilidade urb</title>
-  </programme>
   <programme channel="TVCultura.br" start="20261218120000 -0300" stop="20261218124500 -0300">
     <title lang="pt-BR">Jornal da Tarde News As primeiras notícias do dia de forma objetiva e imparcial. No Jornal da Tarde você acompanha tudo sobre as discussões e votaçõe</title>
   </programme>
@@ -1890,9 +1818,6 @@
   </programme>
   <programme channel="CNNBrasil.br" start="20261218120000 -0300" stop="20261218130000 -0300">
     <title lang="pt-BR">Connect the World News O programa leva o telespectador a uma jornada que atravessa continentes e vai além das manchetes, incluindo histórias que estã</title>
-  </programme>
-  <programme channel="Cancaonova.br" start="20261218120000 -0300" stop="20261218130000 -0300">
-    <title lang="pt-BR">O Tempo É Breve Religious O monsenhor Jonas Abib compartilha ensinamentos e meditações sobre a palavra divina.</title>
   </programme>
   <programme channel="RedeTV.br" start="20261218120000 -0300" stop="20261218130000 -0300">
     <title lang="pt-BR">Bola na Rede Sports talk A atração mostra os principais assuntos esportivos, campeonatos internacionais e torneios nacionais, com os melhores momento</title>
@@ -1942,9 +1867,6 @@
   <programme channel="TVBrasil.br" start="20261218123000 -0300" stop="20261218130000 -0300">
     <title lang="pt-BR">Bem Bahia Entertainment A atração combina música, teatro, poesia, dança, artes plásticas e visuais, eventos de cultura e arte. Busca fortalecer a ide</title>
   </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218123000 -0300" stop="20261218130000 -0300">
-    <title lang="pt-BR">HB Erotic</title>
-  </programme>
   <programme channel="BandPiaui.br" start="20261218123000 -0300" stop="20261218135000 -0300">
     <title lang="pt-BR">Boa Tarde Piauí News Acompanhe o jornal da tarde com notícias e reportagens do cotidiano do Piauí.</title>
   </programme>
@@ -1990,11 +1912,8 @@
   <programme channel="CanalUOL.br" start="20261218130000 -0300" stop="20261218133000 -0300">
     <title lang="pt-BR">Posse de Bola Jornalistas debatem os temas mais relevantes e quentes do futebol brasileiro e mundial.</title>
   </programme>
-  <programme channel="Cancaonova.br" start="20261218130000 -0300" stop="20261218133000 -0300">
-    <title lang="pt-BR">No Colo da Mãe Religious Momento oracional mariano e de acolhimento no colo da Mãe. Direto do Santuário Basílica de Nossa Senhora da Piedade, em Caet</title>
-  </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218130000 -0300" stop="20261218133000 -0300">
-    <title lang="pt-BR">Porn Stars Adults only Acompanhe filmes para lá de salientes com as maiores estrelas da pornografia.</title>
+  <programme channel="SporTV2.br" start="20261218130000 -0300" stop="20261218135500 -0300">
+    <title lang="pt-BR">As Bicampeãs Temporada 1 Episódio 1 - A Estrada Derrotas dolorosas nos Jogos Olímpicos de Atenas 2004 e no Mundial de 2007, além dos Jogos Pan-Americ</title>
   </programme>
   <programme channel="CNNBrasil.br" start="20261218130000 -0300" stop="20261218140000 -0300">
     <title lang="pt-BR">One World News Zain Asher e Bianna Golodryga trazem as principais questões globais e nacionais do dia.</title>
@@ -2019,6 +1938,9 @@
   </programme>
   <programme channel="SporTV.br" start="20261218130000 -0300" stop="20261218153000 -0300">
     <title lang="pt-BR">Seleção Sportv O programa analisa, logo depois dos jogos de futebol do dia, todos os lances e as imagens das melhores jogadas, além de trazer notícia</title>
+  </programme>
+  <programme channel="GloboNews.br" start="20261218130000 -0300" stop="20261218160000 -0300">
+    <title lang="pt-BR">Estúdio i News Acompanhada por um prestigiado time de comentaristas, Andréia Sadi destaca e analisa as principais notícias e o que é assunto nas rede</title>
   </programme>
   <programme channel="tv.assembleia.piaui.br" start="20261218130000 -0300" stop="20261219091500 -0300">
     <title lang="pt-BR">(86) 3200-4300 Mapa do Site Acessibilidade VLibras Contraste Perguntas Frequentes Acessar Mapa do Site Acessibilidade VLibras Contraste Perguntas Fre</title>
@@ -2065,17 +1987,11 @@
   <programme channel="TVCultura.br" start="20261218133000 -0300" stop="20261218134000 -0300">
     <title lang="pt-BR">Portão Mágico Children Uma turma de amigos, de diferentes regiões do Brasil, descobre um Portão Mágico que, ao ser ultrapassado, transporta-os para u</title>
   </programme>
-  <programme channel="Cancaonova.br" start="20261218133000 -0300" stop="20261218134500 -0300">
-    <title lang="pt-BR">Vitrine CN Religious Este programa visa mostrar os produtos como CDs, livros, que contêm conteúdo de evangelização.</title>
-  </programme>
   <programme channel="ESPN2.br" start="20261218133000 -0300" stop="20261218140000 -0300">
     <title lang="pt-BR">UEFA Women's Champions League Highlight Show Os destaques das partidas da Liga dos Campeões da UEFA, principal torneio de futebol feminino entre club</title>
   </programme>
   <programme channel="SextremeBrazil.br" start="20261218133000 -0300" stop="20261218140000 -0300">
     <title lang="pt-BR">Luxúria no Hotel Adults only A empregada dá uma aula de sexo selvagem para um jovem mal-educado.</title>
-  </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218133000 -0300" stop="20261218140000 -0300">
-    <title lang="pt-BR">Maratona Sex Adults only Acompanhe uma seleção de cenas com os melhores atores e atrizes do mundo do pornô nacional.</title>
   </programme>
   <programme channel="tv.assembleia.piaui.br" start="20261218133000 -0300" stop="20261218140000 -0300">
     <title lang="pt-BR">- BOM GOSTO</title>
@@ -2097,9 +2013,6 @@
   </programme>
   <programme channel="TVCultura.br" start="20261218134000 -0300" stop="20261218135000 -0300">
     <title lang="pt-BR">Bino e Fino Children Os irmãos Bino e Fino vivem na África com sua família. Com a ajuda de sua amiga Zeena, a borboleta mágica, os dois aprendem sobr</title>
-  </programme>
-  <programme channel="Cancaonova.br" start="20261218134500 -0300" stop="20261218140000 -0300">
-    <title lang="pt-BR">Shows Canção Nova Religious Momento de louvor, oração e animação com canções ministradas por músicos católicos.</title>
   </programme>
   <programme channel="Playboy.br" start="20261218134500 -0300" stop="20261218140900 -0300">
     <title lang="pt-BR">The Warm Up Temporada 1 Episódio 10 Exercícios físicos inspiram sensações sensuais e vigorosas em treinos inesquecíveis.</title>
@@ -2134,6 +2047,9 @@
   <programme channel="Viva.br" start="20261218135100 -0300" stop="20261218144000 -0300">
     <title lang="pt-BR">Final Feliz Soap A impetuosa Débora se apaixona por Rodrigo. Inicialmente, a dupla nutre uma antipatia mútua gratuita, que acaba se transformando em</title>
   </programme>
+  <programme channel="SporTV2.br" start="20261218135500 -0300" stop="20261218150000 -0300">
+    <title lang="pt-BR">Pesagem do Jungle Fight 159 Special Atletas fazem a pesagem oficial em meio a seus combates no Ginásio Mauro Pinheiro, em São Paulo, SP.</title>
+  </programme>
   <programme channel="TNT.br" start="20261218135800 -0300" stop="20261218142000 -0300">
     <title lang="pt-BR">Todo Mundo Odeia o Chris Temporada 1 Episódio 8 - Todo Mundo Odeia a Lavanderia Enquanto Julius e Rochelle saem para comprar uma televisão, Chris fic</title>
   </programme>
@@ -2155,20 +2071,11 @@
   <programme channel="SextremeBrazil.br" start="20261218140000 -0300" stop="20261218143100 -0300">
     <title lang="pt-BR">Encontros Ardentes XXX Adults only Ela quer transar desesperadamente e, para isso, vai disponibilizar a parte da frente e de trás.</title>
   </programme>
-  <programme channel="Cancaonova.br" start="20261218140000 -0300" stop="20261218144300 -0300">
-    <title lang="pt-BR">Juntos Somos + Religious Acompanhe iniciativa que agrega valores do reino de Deus e, por meio de testemunhos, mostra a força da evangelização da gran</title>
-  </programme>
   <programme channel="CNNBrasil.br" start="20261218140000 -0300" stop="20261218150000 -0300">
     <title lang="pt-BR">One World News Zain Asher e Bianna Golodryga trazem as principais questões globais e nacionais do dia.</title>
   </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218140000 -0300" stop="20261218153000 -0300">
-    <title lang="pt-BR">A Idade da Loba Adults only / 2006 Você vai se sentir um homem de verdade e ela vai se sentir uma menina em seus braços.</title>
-  </programme>
   <programme channel="JovemPanNews.br" start="20261218140000 -0300" stop="20261218160000 -0300">
     <title lang="pt-BR">Tempo Real News As principais notícias do Brasil e do mundo. Informação e opinião em sintonia com quem gosta de acompanhar tudo em tempo real.</title>
-  </programme>
-  <programme channel="GETV.br" start="20261218140000 -0300" stop="20261218180000 -0300">
-    <title lang="pt-BR">GE TV Special</title>
   </programme>
   <programme channel="Premiere2.br" start="20261218140000 -0300" stop="20261218220000 -0300">
     <title lang="pt-BR">Premiere 2 Acompanhe a programação pay-per-view.</title>
@@ -2266,9 +2173,6 @@
   <programme channel="Viva.br" start="20261218144000 -0300" stop="20261218152600 -0300">
     <title lang="pt-BR">O Profeta Soap Clóvis engana todos e Daniel é raptado; Ruth é presa por desacato e acusada de participação no sequestro; Francisco tem uma surpresa d</title>
   </programme>
-  <programme channel="Cancaonova.br" start="20261218144300 -0300" stop="20261218145500 -0300">
-    <title lang="pt-BR">Poder da Palavra Religious Momento de oração e reflexão sobre a palavra do Senhor, com Luzia Santiago.</title>
-  </programme>
   <programme channel="Multishow.br" start="20261218144400 -0300" stop="20261218151100 -0300">
     <title lang="pt-BR">Tô de Graça Temporada 2 Episódio 12 - Tal Mãe Tal Filha Uma onda de desemprego atinge a comunidade. Graça e Briti perdem o ponto de pedinte para uma</title>
   </programme>
@@ -2293,9 +2197,6 @@
   <programme channel="VenusTV.br" start="20261218145200 -0300" stop="20261218161900 -0300">
     <title lang="pt-BR">P...s que Sufocam Adults only / 2023 Duas mulheres incríveis praticamente enterram seus seios enormes e naturais na cara do amante.</title>
   </programme>
-  <programme channel="Cancaonova.br" start="20261218145500 -0300" stop="20261218153000 -0300">
-    <title lang="pt-BR">Terço da Misericórdia Religious Junte-se à reza do Terço da Misericórdia com Maria do Rosário e envie seu pedido de oração.</title>
-  </programme>
   <programme channel="Playboy.br" start="20261218145900 -0300" stop="20261218152400 -0300">
     <title lang="pt-BR">Toyride Temporada 1 Episódio 3 Nikki e Daniel experimentam móveis eróticos.</title>
   </programme>
@@ -2304,6 +2205,9 @@
   </programme>
   <programme channel="TVCultura.br" start="20261218150000 -0300" stop="20261218151500 -0300">
     <title lang="pt-BR">Gildo Children As aventuras diárias do curioso e corajoso menino elefante Gildo.</title>
+  </programme>
+  <programme channel="SporTV2.br" start="20261218150000 -0300" stop="20261218153000 -0300">
+    <title lang="pt-BR">Ippon - Os Bastidores do Judô Martial arts Acompanha os grandes nomes deste esporte ao longo do ciclo olímpico que culmina em Los Angeles 28. Entre c</title>
   </programme>
   <programme channel="TVBrasil.br" start="20261218150000 -0300" stop="20261218153000 -0300">
     <title lang="pt-BR">Nossos Biomas Temporada 1 Episódio 5 Sobrevoe, adentre e explore a Mata Atlântica, Pampa, Pantanal, Caatinga, Amazônia e Cerrado nesta série document</title>
@@ -2350,17 +2254,11 @@
   <programme channel="CanalUOL.br" start="20261218153000 -0300" stop="20261218160000 -0300">
     <title lang="pt-BR">UOL Prime News O melhor do jornalismo do UOL no formato de reportagens e documentários exclusivos.</title>
   </programme>
-  <programme channel="Cancaonova.br" start="20261218153000 -0300" stop="20261218160000 -0300">
-    <title lang="pt-BR">Vocação Start Religious Programa conversa com jovens fiéis que desejam desenvolver ainda mais a fé e a espiritualidade na igreja e entre a comunidade</title>
-  </programme>
   <programme channel="SporTV.br" start="20261218153000 -0300" stop="20261218160000 -0300">
     <title lang="pt-BR">Globo Esporte Um pouquinho de cada Globo Esporte espalhado pelo Brasil. As principais histórias, notícias, num mosaico leve e informativo.</title>
   </programme>
   <programme channel="TVBrasil.br" start="20261218153000 -0300" stop="20261218160000 -0300">
     <title lang="pt-BR">Expedições Documentary Na cidade de Januária, os expedicionários descem o rio São Francisco até a confluência com o Pandeiros, e navegam até chegar a</title>
-  </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218153000 -0300" stop="20261218160000 -0300">
-    <title lang="pt-BR">Brenda Black - Melhores Cenas Adults only / 2025 Por trás de um sorriso de fachada, reside a fatalidade de um corpo que não pode ser casto e que busc</title>
   </programme>
   <programme channel="RecordTV.br" start="20261218153000 -0300" stop="20261218163000 -0300">
     <title lang="pt-BR">Jesus Temporada 1 Episódio 169 Jesus ora no Monte das Oliveiras; Judas segue perturbado e finalmente trai Jesus; Judas dá um beijo em Jesus e o entre</title>
@@ -2385,6 +2283,9 @@
   </programme>
   <programme channel="tv.assembleia.piaui.br" start="20261218153000 -0300" stop="20261218171000 -0300">
     <title lang="pt-BR">- ESTÚDIO INTERATIVO – AO VIVO</title>
+  </programme>
+  <programme channel="SporTV2.br" start="20261218153000 -0300" stop="20261218173000 -0300">
+    <title lang="pt-BR">Programação SporTV2 Acompanhe a programação do canal.</title>
   </programme>
   <programme channel="tv.assembleia.piaui.br" start="20261218153000 -0300" stop="20261218174500 -0300">
     <title lang="pt-BR">- ESTÚDIO INTERATIVO - REPRISE</title>
@@ -2416,12 +2317,6 @@
   <programme channel="TVCultura.br" start="20261218160000 -0300" stop="20261218162000 -0300">
     <title lang="pt-BR">Weme e a Natureza Children Crianças ao redor do mundo falam sobre meio ambiente destacando diferentes elementos da natureza.</title>
   </programme>
-  <programme channel="Cancaonova.br" start="20261218160000 -0300" stop="20261218163000 -0300">
-    <title lang="pt-BR">Preservação Ambiental Religious Com uma abordagem séria e comprometida, Marcelo Chaves promove a educação ambiental e a divulgação da fauna e flora b</title>
-  </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218160000 -0300" stop="20261218163000 -0300">
-    <title lang="pt-BR">Celebridades Adults only Saiba tudo sobre os famosos que decidiram se aventurar no universo pornô.</title>
-  </programme>
   <programme channel="InvestigacaoDiscovery.br" start="20261218160000 -0300" stop="20261218164300 -0300">
     <title lang="pt-BR">Vivendo com o Inimigo - Sombras da Morte Temporada 5 Episódio 1 - No Jardim da Mãe Em 2004, a busca por um assassino que ataca mulheres negras antago</title>
   </programme>
@@ -2439,6 +2334,9 @@
   </programme>
   <programme channel="CanalUOL.br" start="20261218160000 -0300" stop="20261218180000 -0300">
     <title lang="pt-BR">UOL News - 2ª Edição News Fabíola Cidral e Diego Sarza trazem as notícias mais importantes do Brasil e do mundo em tempo real, com análises sobre os</title>
+  </programme>
+  <programme channel="GloboNews.br" start="20261218160000 -0300" stop="20261218180000 -0300">
+    <title lang="pt-BR">GloboNews Mais News Julia Duailibi apresenta as principais notícias do dia e a repercussão dos acontecimentos mais importantes do momento. Tudo com a</title>
   </programme>
   <programme channel="JovemPanNews.br" start="20261218160000 -0300" stop="20261218180000 -0300">
     <title lang="pt-BR">3 em 1 News Diferentes pontos de vista de um mesmo assunto. Cobertura e análise do cenário político brasileiro.</title>
@@ -2481,12 +2379,6 @@
   </programme>
   <programme channel="Viva.br" start="20261218162000 -0300" stop="20261218171600 -0300">
     <title lang="pt-BR">A Força do Querer Soap Caio é convidado para dar palestra. Após alta, Ruy vai pra casa com Amaro. Dantas avisa a Cibele do acidente de Ruy. Rubinho r</title>
-  </programme>
-  <programme channel="Cancaonova.br" start="20261218163000 -0300" stop="20261218170000 -0300">
-    <title lang="pt-BR">Circulando Variety Cobertura de eventos, feiras, lançamentos e inaugurações, entre outras comemorações, além de matérias com novidades circulando por</title>
-  </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218163000 -0300" stop="20261218170000 -0300">
-    <title lang="pt-BR">Carona do Ted Adults only Se tudo pode acontecer entre quatro paredes, também pode sobre quatro rodas. Seguindo a onda das startups de mobilidade urb</title>
   </programme>
   <programme channel="RecordTV.br" start="20261218163000 -0300" stop="20261218174000 -0300">
     <title lang="pt-BR">Cidade Alerta News Programa jornalístico que transmite informações com agilidade e credibilidade, oferecendo ao público uma visão diferente da notíci</title>
@@ -2535,12 +2427,6 @@
   </programme>
   <programme channel="PlayboyHD.br" start="20261218170000 -0300" stop="20261218172400 -0300">
     <title lang="pt-BR">Dream Dates Elite Temporada 1 Episódio 1 Mulheres inteligentes e lindas esperam por você. Relaxe e entregue-se ao prazer.</title>
-  </programme>
-  <programme channel="Cancaonova.br" start="20261218170000 -0300" stop="20261218172800 -0300">
-    <title lang="pt-BR">Cantinho da Criança Children Acompanhe histórias de evangelização para crianças apresentadas de forma divertida e inteligente, com vários personagens</title>
-  </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218170000 -0300" stop="20261218173000 -0300">
-    <title lang="pt-BR">HB Erotic</title>
   </programme>
   <programme channel="BandSports.br" start="20261218170000 -0300" stop="20261218180000 -0300">
     <title lang="pt-BR">Resenha Interview O programa apresenta um bate-papo informal com grandes nomes do futebol brasileiro, boas histórias e muitas informações exclusivas.</title>
@@ -2608,9 +2494,6 @@
   <programme channel="InvestigacaoDiscovery.br" start="20261218172700 -0300" stop="20261218181000 -0300">
     <title lang="pt-BR">Vivendo com o Inimigo - Sombras da Morte Temporada 5 Episódio 4 - A Morte de Dois Espíritos Em 2001 no Colorado, um adolescente navajo gay é assassin</title>
   </programme>
-  <programme channel="Cancaonova.br" start="20261218172800 -0300" stop="20261218173000 -0300">
-    <title lang="pt-BR">Boletim de Notícia News Acompanhe as últimas notícias que abrangem o Brasil e o mundo, com destaques sendo apresentados de forma sucinta, objetiva e</title>
-  </programme>
   <programme channel="DiscoveryChannel.br" start="20261218172800 -0300" stop="20261218181600 -0300">
     <title lang="pt-BR">Ed Stafford, o Sobrevivente Temporada 2 Episódio 9 - Regras de Sobrevivência Ed Stafford cita suas maiores dicas para sobreviver totalmente sozinho,</title>
   </programme>
@@ -2620,20 +2503,17 @@
   <programme channel="tv.assembleia.piaui.br" start="20261218173000 -0300" stop="20261218174000 -0300">
     <title lang="pt-BR">- O DONO DA RUA</title>
   </programme>
-  <programme channel="Cancaonova.br" start="20261218173000 -0300" stop="20261218175000 -0300">
-    <title lang="pt-BR">Novena de Natal Special</title>
-  </programme>
   <programme channel="ESPN2.br" start="20261218173000 -0300" stop="20261218180000 -0300">
     <title lang="pt-BR">Show da Rodada do Inglês O programa traz todos os pormenores da rodada do campeonato inglês com as pontuações dos clubes, gols e lances mais bonitos.</title>
   </programme>
   <programme channel="TVCultura.br" start="20261218173000 -0300" stop="20261218180000 -0300">
     <title lang="pt-BR">Irmão do Jorel Children Um garoto tímido e sem nome é sempre chamado de irmão do Jorel. Sendo quase sempre ofuscado pela fama e popularidade de seu i</title>
   </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218173000 -0300" stop="20261218180000 -0300">
-    <title lang="pt-BR">Porn Stars Adults only Acompanhe filmes para lá de salientes com as maiores estrelas da pornografia.</title>
-  </programme>
   <programme channel="BandPiaui.br" start="20261218173000 -0300" stop="20261218185000 -0300">
     <title lang="pt-BR">Brasil Urgente News Acompanhe os principais acontecimentos do dia no Piauí, com foco em temas do cotidiano.</title>
+  </programme>
+  <programme channel="SporTV2.br" start="20261218173000 -0300" stop="20261218193500 -0300">
+    <title lang="pt-BR">Décima Quinta Etapa - Bruxelas, Bélgica Diamond League Os principais nomes do atletismo mundial se reúnem em uma série anual de competições disputada</title>
   </programme>
   <programme channel="tv.assembleia.piaui.br" start="20261218173000 -0300" stop="20261219173000 -0300">
     <title lang="pt-BR">- DIRETO DO SITE - TARDE</title>
@@ -2680,9 +2560,6 @@
   <programme channel="tv.assembleia.piaui.br" start="20261218175000 -0300" stop="20261218180000 -0300">
     <title lang="pt-BR">- RAZÕES DA FÉ</title>
   </programme>
-  <programme channel="Cancaonova.br" start="20261218175000 -0300" stop="20261218183000 -0300">
-    <title lang="pt-BR">Terço Mariano Religious Acompanhe as rezas do Terço Mariano com o Padre Reginaldo Manzotti.</title>
-  </programme>
   <programme channel="ESPN2.br" start="20261218180000 -0300" stop="20261218182000 -0300">
     <title lang="pt-BR">Momento CBTênis Bastidores, novas gerações e cobertura de torneios nacionais de tênis.</title>
   </programme>
@@ -2694,9 +2571,6 @@
   </programme>
   <programme channel="TVCultura.br" start="20261218180000 -0300" stop="20261218183000 -0300">
     <title lang="pt-BR">O Mundo de Beakman Children O excêntrico cientista Beakman, por meio de experimentos químicos bizarros e divertidos, ilustra conceitos básicos da ciê</title>
-  </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218180000 -0300" stop="20261218183000 -0300">
-    <title lang="pt-BR">Top Sexprivê Adults only Confira os melhores momentos da indústria do entretenimento adulto.</title>
   </programme>
   <programme channel="tv.assembleia.piaui.br" start="20261218180000 -0300" stop="20261218183000 -0300">
     <title lang="pt-BR">– JORNAL ALEPI 2ª EDIÇÃO - AO VIVO</title>
@@ -2719,11 +2593,11 @@
   <programme channel="TVAntena10.br" start="20261218180000 -0300" stop="20261218195500 -0300">
     <title lang="pt-BR">Cidade Alerta Piauí News Acompanhe as principais notícias policiais do estado do Piauí. O programa também presta serviços à comunidade local.</title>
   </programme>
+  <programme channel="GloboNews.br" start="20261218180000 -0300" stop="20261218200000 -0300">
+    <title lang="pt-BR">Jornal GloboNews - Edição das 18 Horas News Natuza Nery apresenta a cobertura completa de tudo o que foi destaque ao longo do dia, no Brasil e no mun</title>
+  </programme>
   <programme channel="JovemPanNews.br" start="20261218180000 -0300" stop="20261218201500 -0300">
     <title lang="pt-BR">Os Pingos nos Is News O programa aborda temas de política e economia em formato de bate-papo e discussão aberta.</title>
-  </programme>
-  <programme channel="GETV.br" start="20261218180000 -0300" stop="20261218220000 -0300">
-    <title lang="pt-BR">GE TV Special</title>
   </programme>
   <programme channel="TNT.br" start="20261218180500 -0300" stop="20261218200900 -0300">
     <title lang="pt-BR">Sing 2 Children / 2021 / 7.4 Can-do koala Buster Moon and his all-star cast of animal performers prepare to launch a dazzling stage extravaganza in t</title>
@@ -2773,9 +2647,6 @@
   <programme channel="TVClube.br" start="20261218182500 -0300" stop="20261218191000 -0300">
     <title lang="pt-BR">Lá na Minha Terra Soap Entre o interior do Nordeste e a metrópole de São Paulo, dois mundos aparentemente distantes se conectam em uma história sobre</title>
   </programme>
-  <programme channel="Cancaonova.br" start="20261218183000 -0300" stop="20261218184500 -0300">
-    <title lang="pt-BR">Vitrine CN Religious Este programa visa mostrar os produtos como CDs, livros, que contêm conteúdo de evangelização.</title>
-  </programme>
   <programme channel="TVBrasil.br" start="20261218183000 -0300" stop="20261218190000 -0300">
     <title lang="pt-BR">Stadium Acompanhe o programa de debates e entrevistas com participação ao vivo de repórteres, atletas, técnicos e comentaristas. Na pauta, esportes d</title>
   </programme>
@@ -2794,9 +2665,6 @@
   <programme channel="SporTV.br" start="20261218183000 -0300" stop="20261218200000 -0300">
     <title lang="pt-BR">Tá na Área As principais notícias do universo esportivo combinadas a formatos de humor e entretenimento. O programa apresenta a cobertura dos fatos d</title>
   </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218183000 -0300" stop="20261218200000 -0300">
-    <title lang="pt-BR">La Casa de Raquel Adults only / 2018 Um grupo de criminosos tenta roubar um objeto valioso da casa de Raquel. Mas durante a operação, eles quebram a</title>
-  </programme>
   <programme channel="SBTNews.br" start="20261218183000 -0300" stop="20261218203000 -0300">
     <title lang="pt-BR">Jornal do SBT News News Notícia sobre política, economia, internacional, saúde e tecnologia, no Brasil e no mundo.</title>
   </programme>
@@ -2814,9 +2682,6 @@
   </programme>
   <programme channel="SexyHot.br" start="20261218184400 -0300" stop="20261218192000 -0300">
     <title lang="pt-BR">Dopamina Adults only / 2021 Psicodélico, sensual e sexual. Um casal resolve passar por uma sessão de sexo, leitura de poesia e descobertas sensoriais</title>
-  </programme>
-  <programme channel="Cancaonova.br" start="20261218184500 -0300" stop="20261218193000 -0300">
-    <title lang="pt-BR">Canção Nova Notícias News As notícias do dia e reportagens com um jornalismo a serviço da vida e da esperança.</title>
   </programme>
   <programme channel="ESPN.br" start="20261218184500 -0300" stop="20261218203000 -0300">
     <title lang="pt-BR">Equipe F Especialistas comentam os principais acontecimentos notícia no futebol brasileiro.</title>
@@ -2896,9 +2761,6 @@
   <programme channel="CNNBrasil.br" start="20261218193000 -0300" stop="20261218200000 -0300">
     <title lang="pt-BR">World Sport Uma análise abrangente das notícias esportivas de todo o mundo, incluindo todos os principais destaques, perfis e entrevistas com os reda</title>
   </programme>
-  <programme channel="Cancaonova.br" start="20261218193000 -0300" stop="20261218200000 -0300">
-    <title lang="pt-BR">Estúdio Canção Nova Religious Acompanhe uma experiência de fé a partir de videoclipes de cantores que fazem parte da história da música católica. 20:</title>
-  </programme>
   <programme channel="MeioNorte.br" start="20261218193000 -0300" stop="20261218200000 -0300">
     <title lang="pt-BR">Olé Os principais gols do futebol piauiense, brasileiro e mundial, com linguagem leve e descontraída.</title>
   </programme>
@@ -2922,6 +2784,9 @@
   </programme>
   <programme channel="SexyHot.br" start="20261218193100 -0300" stop="20261218200800 -0300">
     <title lang="pt-BR">Sexo e Tchau Adults only / 2022 Rápido, prático e muito gostoso, Bruna contrata Dodô para um programa bem servido.</title>
+  </programme>
+  <programme channel="SporTV2.br" start="20261218193500 -0300" stop="20261218215000 -0300">
+    <title lang="pt-BR">Décima Quinta Etapa: Bruxelas, Bélgica - Dia 2 Diamond League Os principais nomes do atletismo mundial se reúnem em uma série anual de competições di</title>
   </programme>
   <programme channel="GloboSP.br" start="20261218194000 -0300" stop="20261218203000 -0300">
     <title lang="pt-BR">Por Você Soap Bela, ginecologista e obstetra, perde a melhor amiga em acidente de carro e precisa enfrentar a dor do luto enquanto tenta cumprir a úl</title>
@@ -2971,12 +2836,6 @@
   <programme channel="TVCultura.br" start="20261218200000 -0300" stop="20261218203000 -0300">
     <title lang="pt-BR">13 Canções para Entender o Samba Entertainment Acompanhe o programa que exibe canções que contam a história do samba no Brasil.</title>
   </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218200000 -0300" stop="20261218203000 -0300">
-    <title lang="pt-BR">Delícia Maranhense Adults only Para o estúdio Erotikaxxx, uma jovem mulher topa estrear fazendo uma dupla penetração.</title>
-  </programme>
-  <programme channel="Cancaonova.br" start="20261218200000 -0300" stop="20261218204500 -0300">
-    <title lang="pt-BR">Especial 37 Anos da TV Canção Nova Special A TV Canção Nova celebra seu 37º aniversário levando a palavra de Deus aos telespectadores.</title>
-  </programme>
   <programme channel="CNNBrasil.br" start="20261218200000 -0300" stop="20261218210000 -0300">
     <title lang="pt-BR">The Brief With Jim Sciutto News O melhor da cobertura da CNN com correspondentes de todo o mundo, para guiar o público global através do ciclo de not</title>
   </programme>
@@ -2988,6 +2847,9 @@
   </programme>
   <programme channel="CanalUOL.br" start="20261218200000 -0300" stop="20261218220000 -0300">
     <title lang="pt-BR">Al Ain x Al Sadd Supercopa Emirados Árabes-Qatar de Futebol Competição regional de futebol masculino envolvendo clubes dos Emirados Árabes Unidos e d</title>
+  </programme>
+  <programme channel="GloboNews.br" start="20261218200000 -0300" stop="20261218220000 -0300">
+    <title lang="pt-BR">Em Pauta News O time de comentaristas analisa e debate os grandes temas políticos, econômicos, culturais e internacionais do dia, aprofundando os ass</title>
   </programme>
   <programme channel="tv.assembleia.piaui.br" start="20261218200000 -0300" stop="20261218220000 -0300">
     <title lang="pt-BR">- CINE ALEPI</title>
@@ -3043,9 +2905,6 @@
   <programme channel="TVCultura.br" start="20261218203000 -0300" stop="20261218210000 -0300">
     <title lang="pt-BR">Opinião Interview Os principais fatos da política e do cotidiano da região de Cuiabá, em debates onde se discute temas polêmicos com a participação d</title>
   </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218203000 -0300" stop="20261218210000 -0300">
-    <title lang="pt-BR">Celebridades Adults only Saiba tudo sobre os famosos que decidiram se aventurar no universo pornô.</title>
-  </programme>
   <programme channel="Band.br" start="20261218203000 -0300" stop="20261218212500 -0300">
     <title lang="pt-BR">A Traição Temporada 2026 Episódio 30 Güzide é uma dedicada juíza de vara de família que acredita ter um casamento e uma vida exemplares. No entanto,</title>
   </programme>
@@ -3082,9 +2941,6 @@
   <programme channel="DiscoveryChannel.br" start="20261218204000 -0300" stop="20261218221500 -0300">
     <title lang="pt-BR">Vida Remota - Missão Resgate Temporada 1 Episódio 3 - A Hora da Verdade dos Wylde Em Montana, os Raney intervêm para ajudar uma família às portas do</title>
   </programme>
-  <programme channel="Cancaonova.br" start="20261218204500 -0300" stop="20261218213000 -0300">
-    <title lang="pt-BR">São Nicolau de Mira Special Nicolau de Mira, bispo caridoso que viveu na atual Turquia, ficou conhecido por ajudar famílias pobres com dotes, deu ori</title>
-  </programme>
   <programme channel="SBT.br" start="20261218204500 -0300" stop="20261218213000 -0300">
     <title lang="pt-BR">Amor Valente Soap A história de amor entre Camila e Daniel, que, apesar da desconfiança, do ressentimento e da sede de vingança, saem vitoriosos e su</title>
   </programme>
@@ -3105,9 +2961,6 @@
   </programme>
   <programme channel="SporTV.br" start="20261218210000 -0300" stop="20261218213000 -0300">
     <title lang="pt-BR">A Reinvenção do Palmeiras Special A história de superação da Sociedade Esportiva Palmeiras, com a reviravolta de 2015. O clube paulista saiu de uma d</title>
-  </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218210000 -0300" stop="20261218213000 -0300">
-    <title lang="pt-BR">Carona do Ted Adults only Se tudo pode acontecer entre quatro paredes, também pode sobre quatro rodas. Seguindo a onda das startups de mobilidade urb</title>
   </programme>
   <programme channel="tv.assembleia.piaui.br" start="20261218210000 -0300" stop="20261218213000 -0300">
     <title lang="pt-BR">- APAE</title>
@@ -3175,9 +3028,6 @@
   <programme channel="TVCidadeVerde.br" start="20261218213000 -0300" stop="20261218220000 -0300">
     <title lang="pt-BR">Sessão +SBT Entertainment Para celebrar os 45 anos da emissora, o programa resgata momentos históricos do acervo do canal.</title>
   </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218213000 -0300" stop="20261218220000 -0300">
-    <title lang="pt-BR">HB Erotic</title>
-  </programme>
   <programme channel="tv.assembleia.piaui.br" start="20261218213000 -0300" stop="20261218220000 -0300">
     <title lang="pt-BR">- CENA ABERTA</title>
   </programme>
@@ -3192,9 +3042,6 @@
   </programme>
   <programme channel="BandSports.br" start="20261218213000 -0300" stop="20261218223000 -0300">
     <title lang="pt-BR">SailGP Final da temporada em Abu Dhabi: as melhores equipes disputam a vitória decisiva no Mubadala SailGP.</title>
-  </programme>
-  <programme channel="Cancaonova.br" start="20261218213000 -0300" stop="20261218223000 -0300">
-    <title lang="pt-BR">Gente de Fé Religious Testemunhos de pessoas comuns, que vivem ou viveram uma grande experiência de fé. Não é enfatizado o milagre ou a graça em si,</title>
   </programme>
   <programme channel="GloboSP.br" start="20261218213000 -0300" stop="20261218224000 -0300">
     <title lang="pt-BR">Quem Ama Cuida Soap Após ser demitida, Adriana tem sua casa destruída por uma enchente que também leva seu marido. Ainda sem entender como seguir, el</title>
@@ -3220,6 +3067,9 @@
   <programme channel="PlayboyHD.br" start="20261218214300 -0300" stop="20261218220200 -0300">
     <title lang="pt-BR">The Campaign Temporada 1 Episódio 1 Seis modelos viajam para o México para filmar um reality show sexy e vanguardista. Eles são bonitos e ousados, e</title>
   </programme>
+  <programme channel="SporTV2.br" start="20261218215000 -0300" stop="20261218222000 -0300">
+    <title lang="pt-BR">Baú do Esporte Rubens Barrichello fala sobre o GP da Europa de 1993, em Donington Park, vencido por Ayrton Senna. O piloto da Stock Car também fala s</title>
+  </programme>
   <programme channel="Viva.br" start="20261218215500 -0300" stop="20261218224000 -0300">
     <title lang="pt-BR">Maria Mercedes Temporada 1 Episódio 53 Malvina trama internar María Mercedes à força, mas o advogado de María Mercedes promete protegê-la. Ela pensa</title>
   </programme>
@@ -3231,9 +3081,6 @@
   </programme>
   <programme channel="TVCultura.br" start="20261218220000 -0300" stop="20261218223000 -0300">
     <title lang="pt-BR">Metrópolis Art Programa que trata todas las tendencias artísticas de vanguardia como el videoarte, el cine experimental, los cortometrajes, los docum</title>
-  </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218220000 -0300" stop="20261218223000 -0300">
-    <title lang="pt-BR">Porn Stars Adults only Acompanhe filmes para lá de salientes com as maiores estrelas da pornografia.</title>
   </programme>
   <programme channel="tv.assembleia.piaui.br" start="20261218220000 -0300" stop="20261218223000 -0300">
     <title lang="pt-BR">- APAE - REPRISE</title>
@@ -3260,7 +3107,7 @@
     <title lang="pt-BR">Premiere 4 Acompanhe a programação pay-per-view. googletag.cmd.push(function() { googletag.display('div-gpt-ad-1570786605020-0'); }); Sobre mi.tv A m</title>
   </programme>
   <programme channel="Premiere7.br" start="20261218220000 -0300" stop="20261218230000 -0300">
-    <title lang="pt-BR">Premiere 7 Acompanhe a programação pay-per-view. googletag.cmd.push(function() { googletag.display('div-gpt-ad-1570786605020-0'); }); Sobre mi.tv A m</title>
+    <title lang="pt-BR">Premiere 7 Acompanhe a programação pay-per-view. Sobre mi.tv A mi.tv é um guia de TV inteligente, com mais de 200 canais de programação, personalizáv</title>
   </programme>
   <programme channel="SporTV.br" start="20261218220000 -0300" stop="20261218230000 -0300">
     <title lang="pt-BR">Troca de Passes O dia a dia do esporte e as principais notícias pelo país.</title>
@@ -3286,11 +3133,11 @@
   <programme channel="MeioNorteHD.br" start="20261218220000 -0300" stop="20261218232000 -0300">
     <title lang="pt-BR">Espaço Gourmet Cooking Lia Formiga recebe renomados chefes de cozinha e convidados, que desvendam os mistérios da culinária com receitas simples e rá</title>
   </programme>
+  <programme channel="GloboNews.br" start="20261218220000 -0300" stop="20261218233000 -0300">
+    <title lang="pt-BR">Jornal das Dez News Aline Midlej e um time de comentaristas apresentam e analisam os bastidores das notícias.</title>
+  </programme>
   <programme channel="RedeTV.br" start="20261218220000 -0300" stop="20261219003000 -0300">
     <title lang="pt-BR">Liga Monstro Combate Liga Monstro Combate Evento de artes marciais que promove grandes combates. Do Hard Rock Café Curitiba, no Paraná.</title>
-  </programme>
-  <programme channel="GETV.br" start="20261218220000 -0300" stop="20261219020000 -0300">
-    <title lang="pt-BR">GE TV Special</title>
   </programme>
   <programme channel="tv.assembleia.piaui.br" start="20261218220000 -0300" stop="20261219060000 -0300">
     <title lang="pt-BR">ÁS</title>
@@ -3316,6 +3163,9 @@
   <programme channel="BandPiaui.br" start="20261218222000 -0300" stop="20261218223000 -0300">
     <title lang="pt-BR">Band Notícias News Acompanhe o programa que traz opinião e foco nos principais temas do dia.</title>
   </programme>
+  <programme channel="SporTV2.br" start="20261218222000 -0300" stop="20261218232000 -0300">
+    <title lang="pt-BR">Hello LA A cobertura acompanha os preparativos esportivos rumo aos Jogos Olímpicos de Los Angeles 2028. Atletas de diversas modalidades concedem depo</title>
+  </programme>
   <programme channel="Playboy.br" start="20261218222400 -0300" stop="20261218224600 -0300">
     <title lang="pt-BR">Sinfully Playboy Temporada 1 Episódio 2 As mulheres rompem barreiras e vivem sem pedir desculpas, despertando umas nas outras faíscas que a maioria n</title>
   </programme>
@@ -3324,12 +3174,6 @@
   </programme>
   <programme channel="BandSports.br" start="20261218223000 -0300" stop="20261218230000 -0300">
     <title lang="pt-BR">The Golf Brasil O programa traz os atletas e o mundo que rodeia o golfe, como o seu círculo de tomadores de decisão, empresários, executivos, empreen</title>
-  </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218223000 -0300" stop="20261218230000 -0300">
-    <title lang="pt-BR">Chama no Privé Erotic Aborda os desafios dos relacionamentos e da sexualidade. Com bom humor e respeito, o programa reúne personalidades para compart</title>
-  </programme>
-  <programme channel="Cancaonova.br" start="20261218223000 -0300" stop="20261218233000 -0300">
-    <title lang="pt-BR">Jovens Sarados Religious Jovens cujo estilo de vida é viver a radicalidade do evangelho buscam a conversão diária e mostram que é possível ser jovem</title>
   </programme>
   <programme channel="TVCultura.br" start="20261218223000 -0300" stop="20261218233000 -0300">
     <title lang="pt-BR">Entrelinhas Educational O jornalista e crítico literário Manuel da Costa Pinto apresenta um programa focado no universo dos livros, com entrevistas c</title>
@@ -3412,9 +3256,6 @@
   <programme channel="BandSports.br" start="20261218230000 -0300" stop="20261219003000 -0300">
     <title lang="pt-BR">Etapa do Rio de Janeiro - Final Feminina STU Pro Tour de Skate Grandes nomes do skate nacional e internacional disputam competição com cinco etapas p</title>
   </programme>
-  <programme channel="sexprive-brasileirinhas.br" start="20261218230000 -0300" stop="20261219003000 -0300">
-    <title lang="pt-BR">Abrindo a Rodinha Adults only / 2010 Veja quatro cenas onde essas mocinhas mostram que sabem muito de sexo.</title>
-  </programme>
   <programme channel="tv.assembleia.piaui.br" start="20261218230000 -0300" stop="20261219060000 -0300">
     <title lang="pt-BR">ÀS</title>
   </programme>
@@ -3439,14 +3280,17 @@
   <programme channel="MeioNorteHD.br" start="20261218232000 -0300" stop="20261218235000 -0300">
     <title lang="pt-BR">PodMeio com Helder Felipe Interview Conversas aprofundadas e atuais com especialistas, autoridades e personagens de destaque que discutem temas relev</title>
   </programme>
+  <programme channel="SporTV2.br" start="20261218232000 -0300" stop="20261219002000 -0300">
+    <title lang="pt-BR">Dancing For Gold Special Todos os detalhes da patinação artística nos Jogos Olímpicos de Inverno Milano 2026.</title>
+  </programme>
   <programme channel="Space.br" start="20261218232700 -0300" stop="20261218235300 -0300">
     <title lang="pt-BR">Operação Fronteira - Brasil Temporada 3 Episódio 20 - Gasolina Ilegal PRF combate crimes nas fronteiras com Venezuela, Bolívia e Paraguai.</title>
   </programme>
   <programme channel="TNT.br" start="20261218233000 -0300" stop="20261218235300 -0300">
     <title lang="pt-BR">Todo Mundo Odeia o Chris Temporada 1 Episódio 5 - Todo Mundo Odeia o Mike Gordo Apesar dos avisos do pai, Chris faz amizade com Mikão, um garoto do b</title>
   </programme>
-  <programme channel="Cancaonova.br" start="20261218233000 -0300" stop="20261219000000 -0300">
-    <title lang="pt-BR">Sorrindo pra Vida Religious Junte-se a um grupo diário de oração, música e meditação da palavra de Deus.</title>
+  <programme channel="GloboNews.br" start="20261218233000 -0300" stop="20261219000000 -0300">
+    <title lang="pt-BR">Diálogos com Mario Sergio Conti Talk Mario Sergio Conti entrevista os personagens mais relevantes da política, cultura e outras áreas, sempre com fig</title>
   </programme>
   <programme channel="GloboSP.br" start="20261218233000 -0300" stop="20261219002000 -0300">
     <title lang="pt-BR">This Is Us - Histórias de Família Temporada 4 Episódio 18 - Estranhos: Parte Dois A família Pearson se reúne para comemorar o primeiro aniversário do</title>
