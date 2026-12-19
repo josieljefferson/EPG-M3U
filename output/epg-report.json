@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:12:51.797236-03:00",
+  "generated_at": "2026-12-19T16:17:02.308535-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG-M3U/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -46,12 +46,12 @@
   ],
   "channels": {
     "configured": 61,
-    "with_programs": 46
+    "with_programs": 47
   },
   "programs": {
-    "total": 1002,
+    "total": 1087,
     "by_source": {
-      "fallback": 1002
+      "fallback": 1087
     },
     "by_channel": {
       "Band.br": 23,
@@ -96,16 +96,17 @@
       "TVBrasil.br": 58,
       "TVCidadeVerde.br": 16,
       "TVClube.br": 22,
-      "TVCultura.br": 63,
+      "TVCultura.br": 66,
       "VenusTV.br": 17,
       "Viva.br": 30,
-      "sexprive-brasileirinhas.br": 25
+      "sexprive-brasileirinhas.br": 25,
+      "tv.assembleia.piaui.br": 82
     }
   },
   "attempts": {
     "total": 154,
-    "successful": 92,
-    "failed": 62
+    "successful": 94,
+    "failed": 60
   },
   "files": {
     "epg": "output/epg.xml",
@@ -319,10 +320,10 @@
       "date": "2026-12-19",
       "source": "alepi",
       "priority": 3,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 82,
       "url": "https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao",
-      "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao\", waiting until \"domcontentloaded\"\n"
+      "error": ""
     },
     {
       "channel_id": "tv.assembleia.piaui.br",
@@ -352,10 +353,10 @@
       "date": "2026-12-20",
       "source": "alepi",
       "priority": 3,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 82,
       "url": "https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao",
-      "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao\", waiting until \"domcontentloaded\"\n"
+      "error": ""
     },
     {
       "channel_id": "BandSports.br",
@@ -1332,7 +1333,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 63,
+      "programs": 66,
       "url": "https://mi.tv/br/canais/cultura-hd",
       "error": ""
     },
@@ -1343,7 +1344,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 63,
+      "programs": 66,
       "url": "https://mi.tv/br/canais/cultura-hd",
       "error": ""
     },
