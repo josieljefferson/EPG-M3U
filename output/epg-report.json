@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:13:24.918371-03:00",
+  "generated_at": "2026-12-19T06:28:21.180661-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG-M3U/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -49,17 +49,17 @@
     "with_programs": 47
   },
   "programs": {
-    "total": 1109,
+    "total": 1085,
     "by_source": {
-      "fallback": 1109
+      "fallback": 1085
     },
     "by_channel": {
       "Band.br": 23,
-      "BandPiaui.br": 24,
+      "BandPiaui.br": 23,
       "BandSports.br": 17,
       "CNNBrasil.br": 21,
       "CanalUOL.br": 30,
-      "Cancaonova.br": 41,
+      "Cancaonova.br": 35,
       "DiscoveryChannel.br": 32,
       "ESPN.br": 18,
       "ESPN2.br": 22,
@@ -85,21 +85,21 @@
       "SBTNews.br": 18,
       "SBTPiaui.br": 16,
       "SextremeBrazil.br": 18,
-      "SexyHot.br": 30,
+      "SexyHot.br": 32,
       "Space.br": 21,
       "SporTV.br": 23,
       "SporTV2.br": 16,
       "SporTV3.br": 13,
       "TNT.br": 24,
       "TVAlvoradaDoSul.br": 22,
-      "TVAntena10.br": 19,
+      "TVAntena10.br": 14,
       "TVBrasil.br": 58,
-      "TVCidadeVerde.br": 18,
-      "TVClube.br": 23,
+      "TVCidadeVerde.br": 16,
+      "TVClube.br": 22,
       "TVCultura.br": 63,
       "VenusTV.br": 17,
       "Viva.br": 30,
-      "sexprive-brasileirinhas.br": 36,
+      "sexprive-brasileirinhas.br": 25,
       "tv.assembleia.piaui.br": 82
     }
   },
@@ -123,7 +123,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 23,
+      "programs": 22,
       "url": "https://mi.tv/br/canais/tv-clube-hd-1",
       "error": ""
     },
@@ -134,7 +134,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 23,
+      "programs": 22,
       "url": "https://mi.tv/br/canais/tv-clube-hd-1",
       "error": ""
     },
@@ -145,7 +145,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 41,
+      "programs": 35,
       "url": "https://mi.tv/br/canais/canc-o-nova",
       "error": ""
     },
@@ -156,7 +156,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 41,
+      "programs": 35,
       "url": "https://mi.tv/br/canais/canc-o-nova",
       "error": ""
     },
@@ -167,7 +167,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 24,
+      "programs": 23,
       "url": "https://mi.tv/br/canais/band-piaui-hd",
       "error": ""
     },
@@ -178,7 +178,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 24,
+      "programs": 23,
       "url": "https://mi.tv/br/canais/band-piaui-hd",
       "error": ""
     },
@@ -189,7 +189,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 18,
+      "programs": 16,
       "url": "https://mi.tv/br/canais/tv-cidade-verde-hd",
       "error": ""
     },
@@ -200,7 +200,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 18,
+      "programs": 16,
       "url": "https://mi.tv/br/canais/tv-cidade-verde-hd",
       "error": ""
     },
@@ -211,7 +211,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 19,
+      "programs": 14,
       "url": "https://mi.tv/br/canais/tv-antena-10-hd",
       "error": ""
     },
@@ -222,7 +222,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 19,
+      "programs": 14,
       "url": "https://mi.tv/br/canais/tv-antena-10-hd",
       "error": ""
     },
@@ -233,7 +233,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 30,
+      "programs": 32,
       "url": "https://mi.tv/br/canais/sexy-hot",
       "error": ""
     },
@@ -244,7 +244,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 30,
+      "programs": 32,
       "url": "https://mi.tv/br/canais/sexy-hot",
       "error": ""
     },
@@ -255,7 +255,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 36,
+      "programs": 25,
       "url": "https://mi.tv/br/canais/sexprive-brasileirinhas",
       "error": ""
     },
@@ -266,7 +266,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 36,
+      "programs": 25,
       "url": "https://mi.tv/br/canais/sexprive-brasileirinhas",
       "error": ""
     },
