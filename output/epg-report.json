@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T06:28:21.180661-03:00",
+  "generated_at": "2026-12-19T12:12:51.797236-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG-M3U/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -46,12 +46,12 @@
   ],
   "channels": {
     "configured": 61,
-    "with_programs": 47
+    "with_programs": 46
   },
   "programs": {
-    "total": 1085,
+    "total": 1002,
     "by_source": {
-      "fallback": 1085
+      "fallback": 1002
     },
     "by_channel": {
       "Band.br": 23,
@@ -69,7 +69,7 @@
       "InvestigacaoDiscovery.br": 33,
       "JovemPanNews.br": 13,
       "MeioNorte.br": 16,
-      "MeioNorteHD.br": 16,
+      "MeioNorteHD.br": 15,
       "Multishow.br": 37,
       "Playboy.br": 39,
       "PlayboyHD.br": 39,
@@ -99,14 +99,13 @@
       "TVCultura.br": 63,
       "VenusTV.br": 17,
       "Viva.br": 30,
-      "sexprive-brasileirinhas.br": 25,
-      "tv.assembleia.piaui.br": 82
+      "sexprive-brasileirinhas.br": 25
     }
   },
   "attempts": {
     "total": 154,
-    "successful": 94,
-    "failed": 60
+    "successful": 92,
+    "failed": 62
   },
   "files": {
     "epg": "output/epg.xml",
@@ -320,10 +319,10 @@
       "date": "2026-12-19",
       "source": "alepi",
       "priority": 3,
-      "success": true,
-      "programs": 82,
+      "success": false,
+      "programs": 0,
       "url": "https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao",
-      "error": ""
+      "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao\", waiting until \"domcontentloaded\"\n"
     },
     {
       "channel_id": "tv.assembleia.piaui.br",
@@ -353,10 +352,10 @@
       "date": "2026-12-20",
       "source": "alepi",
       "priority": 3,
-      "success": true,
-      "programs": 82,
+      "success": false,
+      "programs": 0,
       "url": "https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao",
-      "error": ""
+      "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao\", waiting until \"domcontentloaded\"\n"
     },
     {
       "channel_id": "BandSports.br",
@@ -1685,7 +1684,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 16,
+      "programs": 15,
       "url": "https://mi.tv/br/canais/meio-norte-hd",
       "error": ""
     },
@@ -1696,7 +1695,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 16,
+      "programs": 15,
       "url": "https://mi.tv/br/canais/meio-norte-hd",
       "error": ""
     },
