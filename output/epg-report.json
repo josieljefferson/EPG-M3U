@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T19:42:12.673936-03:00",
+  "generated_at": "2026-12-21T19:59:06.521931-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG-M3U/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -46,14 +46,15 @@
   ],
   "channels": {
     "configured": 61,
-    "with_programs": 45
+    "with_programs": 46
   },
   "programs": {
-    "total": 1112,
+    "total": 1062,
     "by_source": {
-      "fallback": 1112
+      "fallback": 1062
     },
     "by_channel": {
+      "Band.br": 21,
       "BandPiaui.br": 25,
       "BandSports.br": 22,
       "CNNBrasil.br": 26,
@@ -81,6 +82,7 @@
       "RedeGloboTeresina.br": 22,
       "RedeTV.br": 19,
       "SBT.br": 15,
+      "SBTNews.br": 11,
       "SBTPiaui.br": 17,
       "SextremeBrazil.br": 18,
       "SexyHot.br": 30,
@@ -97,14 +99,13 @@
       "TVCultura.br": 71,
       "VenusTV.br": 16,
       "Viva.br": 30,
-      "sexprive-brasileirinhas.br": 34,
-      "tv.assembleia.piaui.br": 82
+      "sexprive-brasileirinhas.br": 34
     }
   },
   "attempts": {
-    "total": 158,
-    "successful": 90,
-    "failed": 68
+    "total": 154,
+    "successful": 92,
+    "failed": 62
   },
   "files": {
     "epg": "output/epg.xml",
@@ -318,10 +319,10 @@
       "date": "2026-12-21",
       "source": "alepi",
       "priority": 3,
-      "success": true,
-      "programs": 82,
+      "success": false,
+      "programs": 0,
       "url": "https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao",
-      "error": ""
+      "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao\", waiting until \"domcontentloaded\"\n"
     },
     {
       "channel_id": "tv.assembleia.piaui.br",
@@ -351,10 +352,10 @@
       "date": "2026-12-22",
       "source": "alepi",
       "priority": 3,
-      "success": true,
-      "programs": 82,
+      "success": false,
+      "programs": 0,
       "url": "https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao",
-      "error": ""
+      "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao\", waiting until \"domcontentloaded\"\n"
     },
     {
       "channel_id": "BandSports.br",
@@ -1110,21 +1111,10 @@
       "date": "2026-12-21",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 21,
       "url": "https://mi.tv/br/canais/band",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "Band.br",
-      "channel_name": "BAND",
-      "date": "2026-12-21",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/band: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "Band.br",
@@ -1132,21 +1122,10 @@
       "date": "2026-12-22",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 21,
       "url": "https://mi.tv/br/canais/band",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "Band.br",
-      "channel_name": "BAND",
-      "date": "2026-12-22",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/band: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "GloboRio.br",
@@ -1550,21 +1529,10 @@
       "date": "2026-12-21",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 11,
       "url": "https://mi.tv/br/canais/sbt-news",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "SBTNews.br",
-      "channel_name": "SBT NEWS",
-      "date": "2026-12-21",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/sbt-news: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "SBTNews.br",
@@ -1572,21 +1540,10 @@
       "date": "2026-12-22",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 11,
       "url": "https://mi.tv/br/canais/sbt-news",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "SBTNews.br",
-      "channel_name": "SBT NEWS",
-      "date": "2026-12-22",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/sbt-news: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "Multishow.br",
