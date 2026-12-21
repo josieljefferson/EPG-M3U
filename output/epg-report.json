@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:45:45.527008-03:00",
+  "generated_at": "2026-12-21T19:42:12.673936-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG-M3U/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -46,15 +46,14 @@
   ],
   "channels": {
     "configured": 61,
-    "with_programs": 47
+    "with_programs": 45
   },
   "programs": {
-    "total": 1144,
+    "total": 1112,
     "by_source": {
-      "fallback": 1144
+      "fallback": 1112
     },
     "by_channel": {
-      "Band.br": 21,
       "BandPiaui.br": 25,
       "BandSports.br": 22,
       "CNNBrasil.br": 26,
@@ -82,7 +81,6 @@
       "RedeGloboTeresina.br": 22,
       "RedeTV.br": 19,
       "SBT.br": 15,
-      "SBTNews.br": 11,
       "SBTPiaui.br": 17,
       "SextremeBrazil.br": 18,
       "SexyHot.br": 30,
@@ -104,9 +102,9 @@
     }
   },
   "attempts": {
-    "total": 154,
-    "successful": 94,
-    "failed": 60
+    "total": 158,
+    "successful": 90,
+    "failed": 68
   },
   "files": {
     "epg": "output/epg.xml",
@@ -1112,10 +1110,21 @@
       "date": "2026-12-21",
       "source": "mitv",
       "priority": 1,
-      "success": true,
-      "programs": 21,
+      "success": false,
+      "programs": 0,
       "url": "https://mi.tv/br/canais/band",
-      "error": ""
+      "error": "Nenhuma programação válida encontrada (0)."
+    },
+    {
+      "channel_id": "Band.br",
+      "channel_name": "BAND",
+      "date": "2026-12-21",
+      "source": "guiadetv",
+      "priority": 2,
+      "success": false,
+      "programs": 0,
+      "url": "https://www.guiadetv.com/busca",
+      "error": "https://www.guiadetv.com/canal/band: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
     },
     {
       "channel_id": "Band.br",
@@ -1123,10 +1132,21 @@
       "date": "2026-12-22",
       "source": "mitv",
       "priority": 1,
-      "success": true,
-      "programs": 21,
+      "success": false,
+      "programs": 0,
       "url": "https://mi.tv/br/canais/band",
-      "error": ""
+      "error": "Nenhuma programação válida encontrada (0)."
+    },
+    {
+      "channel_id": "Band.br",
+      "channel_name": "BAND",
+      "date": "2026-12-22",
+      "source": "guiadetv",
+      "priority": 2,
+      "success": false,
+      "programs": 0,
+      "url": "https://www.guiadetv.com/busca",
+      "error": "https://www.guiadetv.com/canal/band: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
     },
     {
       "channel_id": "GloboRio.br",
@@ -1530,10 +1550,21 @@
       "date": "2026-12-21",
       "source": "mitv",
       "priority": 1,
-      "success": true,
-      "programs": 11,
+      "success": false,
+      "programs": 0,
       "url": "https://mi.tv/br/canais/sbt-news",
-      "error": ""
+      "error": "Nenhuma programação válida encontrada (0)."
+    },
+    {
+      "channel_id": "SBTNews.br",
+      "channel_name": "SBT NEWS",
+      "date": "2026-12-21",
+      "source": "guiadetv",
+      "priority": 2,
+      "success": false,
+      "programs": 0,
+      "url": "https://www.guiadetv.com/busca",
+      "error": "https://www.guiadetv.com/canal/sbt-news: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
     },
     {
       "channel_id": "SBTNews.br",
@@ -1541,10 +1572,21 @@
       "date": "2026-12-22",
       "source": "mitv",
       "priority": 1,
-      "success": true,
-      "programs": 11,
+      "success": false,
+      "programs": 0,
       "url": "https://mi.tv/br/canais/sbt-news",
-      "error": ""
+      "error": "Nenhuma programação válida encontrada (0)."
+    },
+    {
+      "channel_id": "SBTNews.br",
+      "channel_name": "SBT NEWS",
+      "date": "2026-12-22",
+      "source": "guiadetv",
+      "priority": 2,
+      "success": false,
+      "programs": 0,
+      "url": "https://www.guiadetv.com/busca",
+      "error": "https://www.guiadetv.com/canal/sbt-news: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
     },
     {
       "channel_id": "Multishow.br",
