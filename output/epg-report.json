@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T07:13:49.538100-03:00",
+  "generated_at": "2026-12-22T07:30:39.526264-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG-M3U/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -46,17 +46,18 @@
   ],
   "channels": {
     "configured": 61,
-    "with_programs": 45
+    "with_programs": 46
   },
   "programs": {
-    "total": 1027,
+    "total": 1051,
     "by_source": {
-      "fallback": 1027
+      "fallback": 1051
     },
     "by_channel": {
       "Band.br": 22,
       "BandPiaui.br": 25,
       "BandSports.br": 25,
+      "CNNBrasil.br": 24,
       "CanalUOL.br": 29,
       "Cancaonova.br": 40,
       "DiscoveryChannel.br": 25,
@@ -102,9 +103,9 @@
     }
   },
   "attempts": {
-    "total": 156,
-    "successful": 90,
-    "failed": 66
+    "total": 154,
+    "successful": 92,
+    "failed": 62
   },
   "files": {
     "epg": "output/epg.xml",
@@ -1418,21 +1419,10 @@
       "date": "2026-12-22",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 24,
       "url": "https://mi.tv/br/canais/cnn",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "CNNBrasil.br",
-      "channel_name": "CNN BRASIL",
-      "date": "2026-12-22",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/cnn: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "CNNBrasil.br",
@@ -1440,21 +1430,10 @@
       "date": "2026-12-23",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 24,
       "url": "https://mi.tv/br/canais/cnn",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "CNNBrasil.br",
-      "channel_name": "CNN BRASIL",
-      "date": "2026-12-23",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/cnn: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "GloboNews.br",
