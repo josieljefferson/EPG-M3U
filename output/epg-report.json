@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:13:25.808906-03:00",
+  "generated_at": "2026-12-22T22:25:36.668140-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG-M3U/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -46,12 +46,12 @@
   ],
   "channels": {
     "configured": 61,
-    "with_programs": 47
+    "with_programs": 46
   },
   "programs": {
-    "total": 1140,
+    "total": 1058,
     "by_source": {
-      "fallback": 1140
+      "fallback": 1058
     },
     "by_channel": {
       "Band.br": 22,
@@ -99,14 +99,13 @@
       "TVCultura.br": 72,
       "VenusTV.br": 17,
       "Viva.br": 30,
-      "sexprive-brasileirinhas.br": 35,
-      "tv.assembleia.piaui.br": 82
+      "sexprive-brasileirinhas.br": 35
     }
   },
   "attempts": {
     "total": 154,
-    "successful": 94,
-    "failed": 60
+    "successful": 92,
+    "failed": 62
   },
   "files": {
     "epg": "output/epg.xml",
@@ -320,10 +319,10 @@
       "date": "2026-12-22",
       "source": "alepi",
       "priority": 3,
-      "success": true,
-      "programs": 82,
+      "success": false,
+      "programs": 0,
       "url": "https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao",
-      "error": ""
+      "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao\", waiting until \"domcontentloaded\"\n"
     },
     {
       "channel_id": "tv.assembleia.piaui.br",
@@ -353,10 +352,10 @@
       "date": "2026-12-23",
       "source": "alepi",
       "priority": 3,
-      "success": true,
-      "programs": 82,
+      "success": false,
+      "programs": 0,
       "url": "https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao",
-      "error": ""
+      "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao\", waiting until \"domcontentloaded\"\n"
     },
     {
       "channel_id": "BandSports.br",
