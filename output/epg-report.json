@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T07:30:15.050701-03:00",
+  "generated_at": "2026-12-24T17:45:17.479593-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG-M3U/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -49,9 +49,9 @@
     "with_programs": 47
   },
   "programs": {
-    "total": 1102,
+    "total": 1111,
     "by_source": {
-      "fallback": 1102
+      "fallback": 1111
     },
     "by_channel": {
       "Band.br": 20,
@@ -96,7 +96,7 @@
       "TVBrasil.br": 60,
       "TVCidadeVerde.br": 17,
       "TVClube.br": 21,
-      "TVCultura.br": 61,
+      "TVCultura.br": 70,
       "VenusTV.br": 17,
       "Viva.br": 31,
       "sexprive-brasileirinhas.br": 35,
@@ -1333,7 +1333,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 61,
+      "programs": 70,
       "url": "https://mi.tv/br/canais/cultura-hd",
       "error": ""
     },
@@ -1344,7 +1344,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 61,
+      "programs": 70,
       "url": "https://mi.tv/br/canais/cultura-hd",
       "error": ""
     },
