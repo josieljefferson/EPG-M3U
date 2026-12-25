@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:34:53.393548-03:00",
+  "generated_at": "2026-12-25T17:42:07.071877-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG-M3U/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -46,17 +46,17 @@
   ],
   "channels": {
     "configured": 61,
-    "with_programs": 46
+    "with_programs": 47
   },
   "programs": {
-    "total": 1044,
+    "total": 1128,
     "by_source": {
-      "fallback": 1044
+      "fallback": 1128
     },
     "by_channel": {
       "Band.br": 20,
       "BandPiaui.br": 23,
-      "BandSports.br": 29,
+      "BandSports.br": 28,
       "CNNBrasil.br": 25,
       "CanalUOL.br": 29,
       "Cancaonova.br": 31,
@@ -69,7 +69,7 @@
       "InvestigacaoDiscovery.br": 33,
       "JovemPanNews.br": 14,
       "MeioNorte.br": 13,
-      "MeioNorteHD.br": 13,
+      "MeioNorteHD.br": 16,
       "Multishow.br": 46,
       "Playboy.br": 44,
       "PlayboyHD.br": 44,
@@ -99,13 +99,14 @@
       "TVCultura.br": 63,
       "VenusTV.br": 16,
       "Viva.br": 30,
-      "sexprive-brasileirinhas.br": 36
+      "sexprive-brasileirinhas.br": 36,
+      "tv.assembleia.piaui.br": 82
     }
   },
   "attempts": {
     "total": 154,
-    "successful": 92,
-    "failed": 62
+    "successful": 94,
+    "failed": 60
   },
   "files": {
     "epg": "output/epg.xml",
@@ -319,10 +320,10 @@
       "date": "2026-12-25",
       "source": "alepi",
       "priority": 3,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 82,
       "url": "https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao",
-      "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao\", waiting until \"domcontentloaded\"\n"
+      "error": ""
     },
     {
       "channel_id": "tv.assembleia.piaui.br",
@@ -352,10 +353,10 @@
       "date": "2026-12-26",
       "source": "alepi",
       "priority": 3,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 82,
       "url": "https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao",
-      "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao\", waiting until \"domcontentloaded\"\n"
+      "error": ""
     },
     {
       "channel_id": "BandSports.br",
@@ -364,7 +365,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 29,
+      "programs": 28,
       "url": "https://mi.tv/br/canais/bandsports",
       "error": ""
     },
@@ -375,7 +376,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 29,
+      "programs": 28,
       "url": "https://mi.tv/br/canais/bandsports",
       "error": ""
     },
@@ -1684,7 +1685,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 13,
+      "programs": 16,
       "url": "https://mi.tv/br/canais/meio-norte-hd",
       "error": ""
     },
@@ -1695,7 +1696,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 13,
+      "programs": 16,
       "url": "https://mi.tv/br/canais/meio-norte-hd",
       "error": ""
     },
