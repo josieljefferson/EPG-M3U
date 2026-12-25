@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T07:17:45.329612-03:00",
+  "generated_at": "2026-12-25T07:34:53.393548-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG-M3U/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -46,12 +46,12 @@
   ],
   "channels": {
     "configured": 61,
-    "with_programs": 45
+    "with_programs": 46
   },
   "programs": {
-    "total": 1062,
+    "total": 1044,
     "by_source": {
-      "fallback": 1062
+      "fallback": 1044
     },
     "by_channel": {
       "Band.br": 20,
@@ -59,6 +59,7 @@
       "BandSports.br": 29,
       "CNNBrasil.br": 25,
       "CanalUOL.br": 29,
+      "Cancaonova.br": 31,
       "DiscoveryChannel.br": 29,
       "ESPN.br": 25,
       "ESPN2.br": 15,
@@ -84,6 +85,7 @@
       "SBTNews.br": 10,
       "SBTPiaui.br": 17,
       "SextremeBrazil.br": 18,
+      "SexyHot.br": 33,
       "Space.br": 22,
       "SporTV.br": 27,
       "SporTV2.br": 13,
@@ -97,14 +99,13 @@
       "TVCultura.br": 63,
       "VenusTV.br": 16,
       "Viva.br": 30,
-      "sexprive-brasileirinhas.br": 36,
-      "tv.assembleia.piaui.br": 82
+      "sexprive-brasileirinhas.br": 36
     }
   },
   "attempts": {
-    "total": 158,
-    "successful": 90,
-    "failed": 68
+    "total": 154,
+    "successful": 92,
+    "failed": 62
   },
   "files": {
     "epg": "output/epg.xml",
@@ -142,21 +143,10 @@
       "date": "2026-12-25",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 31,
       "url": "https://mi.tv/br/canais/canc-o-nova",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "Cancaonova.br",
-      "channel_name": "TV CANÇÃO NOVA",
-      "date": "2026-12-25",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/canc-o-nova: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "Cancaonova.br",
@@ -164,21 +154,10 @@
       "date": "2026-12-26",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 31,
       "url": "https://mi.tv/br/canais/canc-o-nova",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "Cancaonova.br",
-      "channel_name": "TV CANÇÃO NOVA",
-      "date": "2026-12-26",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/canc-o-nova: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "BandPiaui.br",
@@ -252,21 +231,10 @@
       "date": "2026-12-25",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 33,
       "url": "https://mi.tv/br/canais/sexy-hot",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "SexyHot.br",
-      "channel_name": "SEXY HOT",
-      "date": "2026-12-25",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/sexy-hot: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "SexyHot.br",
@@ -274,21 +242,10 @@
       "date": "2026-12-26",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 33,
       "url": "https://mi.tv/br/canais/sexy-hot",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "SexyHot.br",
-      "channel_name": "SEXY HOT",
-      "date": "2026-12-26",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/sexy-hot: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "sexprive-brasileirinhas.br",
@@ -362,10 +319,10 @@
       "date": "2026-12-25",
       "source": "alepi",
       "priority": 3,
-      "success": true,
-      "programs": 82,
+      "success": false,
+      "programs": 0,
       "url": "https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao",
-      "error": ""
+      "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao\", waiting until \"domcontentloaded\"\n"
     },
     {
       "channel_id": "tv.assembleia.piaui.br",
@@ -395,10 +352,10 @@
       "date": "2026-12-26",
       "source": "alepi",
       "priority": 3,
-      "success": true,
-      "programs": 82,
+      "success": false,
+      "programs": 0,
       "url": "https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao",
-      "error": ""
+      "error": "Page.goto: Timeout 60000ms exceeded.\nCall log:\n  - navigating to \"https://www.al.pi.leg.br/comunicacao/tv-assembleia/programacao\", waiting until \"domcontentloaded\"\n"
     },
     {
       "channel_id": "BandSports.br",
