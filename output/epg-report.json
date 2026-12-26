@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T07:05:02.650172-03:00",
+  "generated_at": "2026-12-26T16:34:23.438107-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG-M3U/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -46,12 +46,12 @@
   ],
   "channels": {
     "configured": 61,
-    "with_programs": 47
+    "with_programs": 46
   },
   "programs": {
-    "total": 1089,
+    "total": 1067,
     "by_source": {
-      "fallback": 1089
+      "fallback": 1067
     },
     "by_channel": {
       "Band.br": 20,
@@ -86,7 +86,6 @@
       "SBTPiaui.br": 16,
       "SextremeBrazil.br": 18,
       "SexyHot.br": 34,
-      "Space.br": 22,
       "SporTV.br": 26,
       "SporTV2.br": 10,
       "SporTV3.br": 15,
@@ -104,9 +103,9 @@
     }
   },
   "attempts": {
-    "total": 154,
-    "successful": 94,
-    "failed": 60
+    "total": 156,
+    "successful": 92,
+    "failed": 64
   },
   "files": {
     "epg": "output/epg.xml",
@@ -1024,10 +1023,21 @@
       "date": "2026-12-26",
       "source": "mitv",
       "priority": 1,
-      "success": true,
-      "programs": 22,
+      "success": false,
+      "programs": 0,
       "url": "https://mi.tv/br/canais/space",
-      "error": ""
+      "error": "Nenhuma programação válida encontrada (0)."
+    },
+    {
+      "channel_id": "Space.br",
+      "channel_name": "SPACE",
+      "date": "2026-12-26",
+      "source": "guiadetv",
+      "priority": 2,
+      "success": false,
+      "programs": 0,
+      "url": "https://www.guiadetv.com/busca",
+      "error": "https://www.guiadetv.com/canal/space: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
     },
     {
       "channel_id": "Space.br",
@@ -1035,10 +1045,21 @@
       "date": "2026-12-27",
       "source": "mitv",
       "priority": 1,
-      "success": true,
-      "programs": 22,
+      "success": false,
+      "programs": 0,
       "url": "https://mi.tv/br/canais/space",
-      "error": ""
+      "error": "Nenhuma programação válida encontrada (0)."
+    },
+    {
+      "channel_id": "Space.br",
+      "channel_name": "SPACE",
+      "date": "2026-12-27",
+      "source": "guiadetv",
+      "priority": 2,
+      "success": false,
+      "programs": 0,
+      "url": "https://www.guiadetv.com/busca",
+      "error": "https://www.guiadetv.com/canal/space: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
     },
     {
       "channel_id": "TNT.br",
