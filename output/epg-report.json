@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T17:01:46.951745-03:00",
+  "generated_at": "2026-12-27T22:01:21.868990-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG-M3U/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -46,12 +46,12 @@
   ],
   "channels": {
     "configured": 61,
-    "with_programs": 44
+    "with_programs": 47
   },
   "programs": {
-    "total": 890,
+    "total": 983,
     "by_source": {
-      "fallback": 890
+      "fallback": 983
     },
     "by_channel": {
       "Band.br": 20,
@@ -71,6 +71,7 @@
       "MeioNorte.br": 17,
       "MeioNorteHD.br": 17,
       "Multishow.br": 47,
+      "Playboy.br": 40,
       "PlayboyHD.br": 40,
       "Premiere2.br": 3,
       "Premiere3.br": 3,
@@ -92,8 +93,10 @@
       "TNT.br": 30,
       "TVAlvoradaDoSul.br": 15,
       "TVAntena10.br": 13,
+      "TVBrasil.br": 27,
       "TVCidadeVerde.br": 10,
       "TVClube.br": 15,
+      "TVCultura.br": 26,
       "VenusTV.br": 17,
       "Viva.br": 30,
       "sexprive-brasileirinhas.br": 27,
@@ -101,9 +104,9 @@
     }
   },
   "attempts": {
-    "total": 160,
-    "successful": 88,
-    "failed": 72
+    "total": 154,
+    "successful": 94,
+    "failed": 60
   },
   "files": {
     "epg": "output/epg.xml",
@@ -1307,21 +1310,10 @@
       "date": "2026-12-27",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 27,
       "url": "https://mi.tv/br/canais/tv-brasil",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "TVBrasil.br",
-      "channel_name": "TV BRASIL",
-      "date": "2026-12-27",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/tv-brasil: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "TVBrasil.br",
@@ -1329,21 +1321,10 @@
       "date": "2026-12-28",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 27,
       "url": "https://mi.tv/br/canais/tv-brasil",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "TVBrasil.br",
-      "channel_name": "TV BRASIL",
-      "date": "2026-12-28",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/tv-brasil: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "TVCultura.br",
@@ -1351,21 +1332,10 @@
       "date": "2026-12-27",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 26,
       "url": "https://mi.tv/br/canais/cultura-hd",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "TVCultura.br",
-      "channel_name": "TV CULTURA",
-      "date": "2026-12-27",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/cultura-hd: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "TVCultura.br",
@@ -1373,21 +1343,10 @@
       "date": "2026-12-28",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 26,
       "url": "https://mi.tv/br/canais/cultura-hd",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "TVCultura.br",
-      "channel_name": "TV CULTURA",
-      "date": "2026-12-28",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/cultura-hd: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "BandNews.br",
@@ -1747,21 +1706,10 @@
       "date": "2026-12-27",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 40,
       "url": "https://mi.tv/br/canais/playboy",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "Playboy.br",
-      "channel_name": "PLAYBOY",
-      "date": "2026-12-27",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/playboy: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "Playboy.br",
@@ -1769,21 +1717,10 @@
       "date": "2026-12-28",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 40,
       "url": "https://mi.tv/br/canais/playboy",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "Playboy.br",
-      "channel_name": "PLAYBOY",
-      "date": "2026-12-28",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/playboy: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "PlayboyHD.br",
