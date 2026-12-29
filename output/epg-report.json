@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T08:07:53.088139-03:00",
+  "generated_at": "2026-12-29T19:00:41.661447-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG-M3U/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -49,13 +49,13 @@
     "with_programs": 47
   },
   "programs": {
-    "total": 1143,
+    "total": 1144,
     "by_source": {
-      "fallback": 1143
+      "fallback": 1144
     },
     "by_channel": {
       "Band.br": 22,
-      "BandPiaui.br": 25,
+      "BandPiaui.br": 26,
       "BandSports.br": 30,
       "CNNBrasil.br": 24,
       "CanalUOL.br": 29,
@@ -68,8 +68,8 @@
       "GloboSP.br": 23,
       "InvestigacaoDiscovery.br": 40,
       "JovemPanNews.br": 13,
-      "MeioNorte.br": 18,
-      "MeioNorteHD.br": 18,
+      "MeioNorte.br": 15,
+      "MeioNorteHD.br": 15,
       "Multishow.br": 47,
       "Playboy.br": 40,
       "PlayboyHD.br": 40,
@@ -96,7 +96,7 @@
       "TVBrasil.br": 58,
       "TVCidadeVerde.br": 17,
       "TVClube.br": 22,
-      "TVCultura.br": 64,
+      "TVCultura.br": 70,
       "VenusTV.br": 17,
       "Viva.br": 30,
       "sexprive-brasileirinhas.br": 35,
@@ -167,7 +167,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 25,
+      "programs": 26,
       "url": "https://mi.tv/br/canais/band-piaui-hd",
       "error": ""
     },
@@ -178,7 +178,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 25,
+      "programs": 26,
       "url": "https://mi.tv/br/canais/band-piaui-hd",
       "error": ""
     },
@@ -1333,7 +1333,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 64,
+      "programs": 70,
       "url": "https://mi.tv/br/canais/cultura-hd",
       "error": ""
     },
@@ -1344,7 +1344,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 64,
+      "programs": 70,
       "url": "https://mi.tv/br/canais/cultura-hd",
       "error": ""
     },
@@ -1663,7 +1663,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 18,
+      "programs": 15,
       "url": "https://mi.tv/br/canais/meio-norte",
       "error": ""
     },
@@ -1674,7 +1674,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 18,
+      "programs": 15,
       "url": "https://mi.tv/br/canais/meio-norte",
       "error": ""
     },
@@ -1685,7 +1685,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 18,
+      "programs": 15,
       "url": "https://mi.tv/br/canais/meio-norte-hd",
       "error": ""
     },
@@ -1696,7 +1696,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 18,
+      "programs": 15,
       "url": "https://mi.tv/br/canais/meio-norte-hd",
       "error": ""
     },
