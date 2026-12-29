@@ -521,7 +521,7 @@
     <title lang="pt-BR">GE TV Special googletag.cmd.push(function() { googletag.display('div-gpt-ad-1570786605020-0'); }); Sobre mi.tv A mi.tv é um guia de TV inteligente, c</title>
   </programme>
   <programme channel="SBTNews.br" start="20261228020000 -0300" stop="20261228030000 -0300">
-    <title lang="pt-BR">SBT Notícias News Os principais assuntos e notícias do Brasil e do mundo e tudo que ganhou repercussão durante o dia. Sobre mi.tv A mi.tv é um guia d</title>
+    <title lang="pt-BR">SBT Notícias News Os principais assuntos e notícias do Brasil e do mundo e tudo que ganhou repercussão durante o dia. googletag.cmd.push(function() {</title>
   </programme>
   <programme channel="TVCultura.br" start="20261228020000 -0300" stop="20261228030000 -0300">
     <title lang="pt-BR">Jornal da Cultura News As principais notícias do Brasil e do mundo, sempre com comentários de especialistas.</title>
@@ -872,10 +872,10 @@
     <title lang="pt-BR">Baltimore Ravens x Cleveland Browns NFL Todas as emoções da National Football League, a liga profissional de futebol americano dos EUA. googletag.cmd</title>
   </programme>
   <programme channel="GloboNews.br" start="20261228050000 -0300" stop="20261228060000 -0300">
-    <title lang="pt-BR">Jornal GloboNews - Edição das 5 Horas News Os principais fatos que acontecem no Brasil e no mundo. Sobre mi.tv A mi.tv é um guia de TV inteligente, c</title>
+    <title lang="pt-BR">Jornal GloboNews - Edição das 5 Horas News Os principais fatos que acontecem no Brasil e no mundo. googletag.cmd.push(function() { googletag.display(</title>
   </programme>
   <programme channel="JovemPanNews.br" start="20261228050000 -0300" stop="20261228060000 -0300">
-    <title lang="pt-BR">Jornal da Manhã - 1ª Edição News O time de comentaristas da Jovem Pan analisa os principais assuntos do dia. Sobre mi.tv A mi.tv é um guia de TV inte</title>
+    <title lang="pt-BR">Jornal da Manhã - 1ª Edição News O time de comentaristas da Jovem Pan analisa os principais assuntos do dia. googletag.cmd.push(function() { googleta</title>
   </programme>
   <programme channel="RecordTV.br" start="20261228050000 -0300" stop="20261228060000 -0300">
     <title lang="pt-BR">Balanço Geral Manhã News O programa apresenta reportagens exclusivas, denúncias e prestação de serviços. googletag.cmd.push(function() { googletag.di</title>
@@ -992,7 +992,7 @@
     <title lang="pt-BR">A Vila Temporada 4 Episódio 2 - Fake News Rique e Violeta criam um jornal da vila repleto de fake news. O ator Caio Castro surge na vila para saber q</title>
   </programme>
   <programme channel="TNT.br" start="20261228055600 -0300" stop="20261228065600 -0300">
-    <title lang="pt-BR">TNT Buzz Temporada 15 Episódio 117 Uma atração com diversas entrevistas, além de notícias do mundo do entretenimento. googletag.cmd.push(function() {</title>
+    <title lang="pt-BR">TNT Buzz Temporada 15 Episódio 117 Uma atração com diversas entrevistas, além de notícias do mundo do entretenimento. Sobre mi.tv A mi.tv é um guia d</title>
   </programme>
   <programme channel="Space.br" start="20261228060000 -0300" stop="20261228060100 -0300">
     <title lang="pt-BR">TNT Buzz Entertainment Interview style program, reporting on world news and entertainment.</title>
@@ -2285,19 +2285,19 @@
     <title lang="pt-BR">GE TV Special</title>
   </programme>
   <programme channel="Premiere2.br" start="20261228140000 -0300" stop="20261228220000 -0300">
-    <title lang="pt-BR">Premiere 2 Acompanhe a programação pay-per-view. 47 min restantes</title>
+    <title lang="pt-BR">Premiere 2 Acompanhe a programação pay-per-view. 33 min restantes</title>
   </programme>
   <programme channel="Premiere3.br" start="20261228140000 -0300" stop="20261228220000 -0300">
-    <title lang="pt-BR">Premiere 3 Acompanhe a programação pay-per-view. 47 min restantes</title>
+    <title lang="pt-BR">Premiere 3 Acompanhe a programação pay-per-view. 33 min restantes</title>
   </programme>
   <programme channel="Premiere4.br" start="20261228140000 -0300" stop="20261228220000 -0300">
-    <title lang="pt-BR">Premiere 4 Acompanhe a programação pay-per-view. 47 min restantes</title>
+    <title lang="pt-BR">Premiere 4 Acompanhe a programação pay-per-view. 33 min restantes</title>
   </programme>
   <programme channel="Premiere6.br" start="20261228140000 -0300" stop="20261228220000 -0300">
-    <title lang="pt-BR">Premiere 6 Acompanhe a programação pay-per-view. 46 min restantes</title>
+    <title lang="pt-BR">Premiere 6 Acompanhe a programação pay-per-view. 32 min restantes</title>
   </programme>
   <programme channel="Premiere7.br" start="20261228140000 -0300" stop="20261228220000 -0300">
-    <title lang="pt-BR">Premiere 7 Acompanhe a programação pay-per-view. 46 min restantes</title>
+    <title lang="pt-BR">Premiere 7 Acompanhe a programação pay-per-view. 32 min restantes</title>
   </programme>
   <programme channel="SexyHot.br" start="20261228140200 -0300" stop="20261228142000 -0300">
     <title lang="pt-BR">Câmera Indiscreta Temporada 2 Episódio 2 - Sexo no Escritório Acompanhe as histórias mais quentes e molhadas captadas por câmeras bem indiscretas. 14</title>
@@ -2891,7 +2891,7 @@
     <title lang="pt-BR">Os Pingos nos Is News O programa aborda temas de política e economia em formato de bate-papo e discussão aberta.</title>
   </programme>
   <programme channel="GETV.br" start="20261228180000 -0300" stop="20261228220000 -0300">
-    <title lang="pt-BR">GE TV Special 48 min restantes</title>
+    <title lang="pt-BR">GE TV Special 34 min restantes</title>
   </programme>
   <programme channel="InvestigacaoDiscovery.br" start="20261228180700 -0300" stop="20261228183000 -0300">
     <title lang="pt-BR">Olhos da Lei Temporada 1 Episódio 14 - Operações Delicadas O COPOM aciona o GATE para atuar no caso de uma mulher que faz um bebê de refém; o Centro</title>
@@ -3206,7 +3206,7 @@
     <title lang="pt-BR">Jornal Nacional News As principais notícias do Brasil e do mundo, tendo sempre em pauta atualidades, matérias de denúncia e investigação. O telejorna</title>
   </programme>
   <programme channel="RedeTV.br" start="20261228203000 -0300" stop="20261228213000 -0300">
-    <title lang="pt-BR">Igreja Internacional da Graça de Deus Religious Acompanhe a programação da Igreja Universal da Graça de Deus. 13 min restantes</title>
+    <title lang="pt-BR">Igreja Internacional da Graça de Deus Religious Acompanhe a programação da Igreja Universal da Graça de Deus.</title>
   </programme>
   <programme channel="TVAlvoradaDoSul.br" start="20261228203000 -0300" stop="20261228213000 -0300">
     <title lang="pt-BR">Jornal Nacional News As principais notícias do Brasil e do mundo, tendo sempre em pauta atualidades, matérias de denúncia e investigação. O telejorna</title>
@@ -3215,13 +3215,13 @@
     <title lang="pt-BR">Jornal Nacional News As principais notícias do Brasil e do mundo, tendo sempre em pauta atualidades, matérias de denúncia e investigação. O telejorna</title>
   </programme>
   <programme channel="SBTNews.br" start="20261228203000 -0300" stop="20261228230000 -0300">
-    <title lang="pt-BR">News Noite News Balanço analítico dos principais acontecimentos do dia na política e na economia. 1 hora 40 min restantes</title>
+    <title lang="pt-BR">News Noite News Balanço analítico dos principais acontecimentos do dia na política e na economia. 1 hora 25 min restantes</title>
   </programme>
   <programme channel="Multishow.br" start="20261228203100 -0300" stop="20261228211200 -0300">
     <title lang="pt-BR">A Grande Família Temporada 2 Episódio 9 - A Escolha de Bebel Bebel e Agostinho comemoram o aniversário de casamento em um restaurante chique e Bebel</title>
   </programme>
   <programme channel="SporTV3.br" start="20261228203500 -0300" stop="20261228233500 -0300">
-    <title lang="pt-BR">Las Vegas Raiders x Tennessee Titans NFL Todas as emoções da National Football League, a liga profissional de futebol americano dos EUA. 2 horas 20 m</title>
+    <title lang="pt-BR">Las Vegas Raiders x Tennessee Titans NFL Todas as emoções da National Football League, a liga profissional de futebol americano dos EUA. 2 horas 5 mi</title>
   </programme>
   <programme channel="DiscoveryChannel.br" start="20261228203600 -0300" stop="20261228212600 -0300">
     <title lang="pt-BR">Pesca Mortal Temporada 22 Episódio 3 - Incêndio na Chaminé Ao unirem forças, Sig e Jake colocam os seus barcos em rota de colisão. As tensões entre a</title>
@@ -3275,7 +3275,7 @@
     <title lang="pt-BR">– MATUTANDO</title>
   </programme>
   <programme channel="BandSports.br" start="20261228210000 -0300" stop="20261228220000 -0300">
-    <title lang="pt-BR">Retrospectiva 2026 Os duelos e momentos mais importantes de eventos esportivos que marcaram época no ano de 2026. 51 min restantes</title>
+    <title lang="pt-BR">Retrospectiva 2026 Os duelos e momentos mais importantes de eventos esportivos que marcaram época no ano de 2026. 36 min restantes</title>
   </programme>
   <programme channel="CNNBrasil.br" start="20261228210000 -0300" stop="20261228220000 -0300">
     <title lang="pt-BR">Erin Burnett OutFront News O programa cobre os acontecimentos mais importantes do dia. Imagens gravadas por equipes de correspondentes da CNN são apr</title>
@@ -3287,7 +3287,7 @@
     <title lang="pt-BR">SportsCenter Os principais fatos do mundo esportivo, com as imagens que marcaram o dia, temas fundamentais e polêmicos. Informação apurada e opinião</title>
   </programme>
   <programme channel="ESPN2.br" start="20261228210000 -0300" stop="20261228220000 -0300">
-    <title lang="pt-BR">ESPN League Notícias, análises e curiosidades sobre tudo o que rola com a bola: redonda, oval ou achatada. 50 min restantes</title>
+    <title lang="pt-BR">ESPN League Notícias, análises e curiosidades sobre tudo o que rola com a bola: redonda, oval ou achatada. 35 min restantes</title>
   </programme>
   <programme channel="RecordTV.br" start="20261228210000 -0300" stop="20261228220000 -0300">
     <title lang="pt-BR">Iludida Soap Bahar celebra o divórcio e Asya desmente a matéria do jornal para a amiga e para o filho Ali. Na escola, Ali sofre constrangimento, mas</title>
@@ -3296,7 +3296,7 @@
     <title lang="pt-BR">Iludida Soap Bahar celebra o divórcio e Asya desmente a matéria do jornal para a amiga e para o filho Ali. Na escola, Ali sofre constrangimento, mas</title>
   </programme>
   <programme channel="TVCultura.br" start="20261228210000 -0300" stop="20261228220000 -0300">
-    <title lang="pt-BR">Jornal da Cultura News As principais notícias do Brasil e do mundo, sempre com comentários de especialistas. 42 min restantes</title>
+    <title lang="pt-BR">Jornal da Cultura News As principais notícias do Brasil e do mundo, sempre com comentários de especialistas. 27 min restantes</title>
   </programme>
   <programme channel="tv.assembleia.piaui.br" start="20261228210000 -0300" stop="20261228220000 -0300">
     <title lang="pt-BR">- SARAU 17.1</title>
@@ -3317,13 +3317,13 @@
     <title lang="pt-BR">A Grande Família Temporada 2 Episódio 10 - Amigos, Amigos, Negócios à Parte Seu Flor dá dinheiro para Agostinho fazer uma aposta no bicho, mas ele ap</title>
   </programme>
   <programme channel="Playboy.br" start="20261228211700 -0300" stop="20261228213900 -0300">
-    <title lang="pt-BR">A Guide to Her Pleasure Adults only Dicas e sugestões para ajudar a mulher a aprimorar suas experiências sensuais e sexuais. 18 min restantes</title>
+    <title lang="pt-BR">A Guide to Her Pleasure Adults only Dicas e sugestões para ajudar a mulher a aprimorar suas experiências sensuais e sexuais. 3 min restantes</title>
   </programme>
   <programme channel="PlayboyHD.br" start="20261228211700 -0300" stop="20261228213900 -0300">
-    <title lang="pt-BR">A Guide to Her Pleasure Adults only Dicas e sugestões para ajudar a mulher a aprimorar suas experiências sensuais e sexuais. 17 min restantes</title>
+    <title lang="pt-BR">A Guide to Her Pleasure Adults only Dicas e sugestões para ajudar a mulher a aprimorar suas experiências sensuais e sexuais. 3 min restantes</title>
   </programme>
   <programme channel="SexyHot.br" start="20261228211800 -0300" stop="20261228224300 -0300">
-    <title lang="pt-BR">A Gamer Safadinha Adults only O computador quebrado de uma gamer cria um clima com o técnico e transforma o conserto em safadeza.</title>
+    <title lang="pt-BR">A Gamer Safadinha Adults only O computador quebrado de uma gamer cria um clima com o técnico e transforma o conserto em safadeza. 1 hora 20 min resta</title>
   </programme>
   <programme channel="Band.br" start="20261228212500 -0300" stop="20261228222000 -0300">
     <title lang="pt-BR">Show da Fé Special Momentos de comunhão, louvor e edificação para aqueles que desejam estar diante da presença de Deus e crescer em graça e conhecime</title>
@@ -3335,7 +3335,7 @@
     <title lang="pt-BR">Pesca Mortal Temporada 22 Episódio 4 - Jogo da Fome O freezer do Time Bandit quebra e John faz uma viagem de emergência até a Ilha St. George para al</title>
   </programme>
   <programme channel="RedeTV.br" start="20261228213000 -0300" stop="20261228214000 -0300">
-    <title lang="pt-BR">Rapidinhas da Fama Variety As últimas novidades do mundo dos famosos de maneira rápida e dinâmica.</title>
+    <title lang="pt-BR">Rapidinhas da Fama Variety As últimas novidades do mundo dos famosos de maneira rápida e dinâmica. 8 min restantes</title>
   </programme>
   <programme channel="sexprive-brasileirinhas.br" start="20261228213000 -0300" stop="20261228220000 -0300">
     <title lang="pt-BR">HB Adults only</title>
