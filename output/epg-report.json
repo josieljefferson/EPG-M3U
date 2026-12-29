@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T08:31:41.753331-03:00",
+  "generated_at": "2026-12-28T21:21:29.964184-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG-M3U/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -46,12 +46,12 @@
   ],
   "channels": {
     "configured": 61,
-    "with_programs": 44
+    "with_programs": 47
   },
   "programs": {
-    "total": 1068,
+    "total": 1142,
     "by_source": {
-      "fallback": 1068
+      "fallback": 1142
     },
     "by_channel": {
       "Band.br": 21,
@@ -71,10 +71,12 @@
       "MeioNorte.br": 19,
       "MeioNorteHD.br": 19,
       "Multishow.br": 48,
+      "Playboy.br": 42,
       "PlayboyHD.br": 42,
       "Premiere2.br": 3,
       "Premiere3.br": 3,
       "Premiere4.br": 3,
+      "Premiere6.br": 3,
       "Premiere7.br": 3,
       "RecordTV.br": 26,
       "RedeGloboTeresina.br": 21,
@@ -96,14 +98,15 @@
       "TVClube.br": 21,
       "TVCultura.br": 69,
       "VenusTV.br": 17,
+      "Viva.br": 29,
       "sexprive-brasileirinhas.br": 34,
       "tv.assembleia.piaui.br": 82
     }
   },
   "attempts": {
-    "total": 160,
-    "successful": 88,
-    "failed": 72
+    "total": 154,
+    "successful": 94,
+    "failed": 60
   },
   "files": {
     "epg": "output/epg.xml",
@@ -779,21 +782,10 @@
       "date": "2026-12-28",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 3,
       "url": "https://mi.tv/br/canais/premiere-6",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "Premiere6.br",
-      "channel_name": "PREMIERE 6",
-      "date": "2026-12-28",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/premiere-6: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "Premiere6.br",
@@ -801,21 +793,10 @@
       "date": "2026-12-29",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 3,
       "url": "https://mi.tv/br/canais/premiere-6",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "Premiere6.br",
-      "channel_name": "PREMIERE 6",
-      "date": "2026-12-29",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/premiere-6: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "Premiere7.br",
@@ -1637,21 +1618,10 @@
       "date": "2026-12-28",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 29,
       "url": "https://mi.tv/br/canais/viva",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "Viva.br",
-      "channel_name": "VIVA",
-      "date": "2026-12-28",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/viva: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "Viva.br",
@@ -1659,21 +1629,10 @@
       "date": "2026-12-29",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 29,
       "url": "https://mi.tv/br/canais/viva",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "Viva.br",
-      "channel_name": "VIVA",
-      "date": "2026-12-29",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/viva: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "TVAlvoradaDoSul.br",
@@ -1747,21 +1706,10 @@
       "date": "2026-12-28",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 42,
       "url": "https://mi.tv/br/canais/playboy",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "Playboy.br",
-      "channel_name": "PLAYBOY",
-      "date": "2026-12-28",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/playboy: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "Playboy.br",
@@ -1769,21 +1717,10 @@
       "date": "2026-12-29",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 42,
       "url": "https://mi.tv/br/canais/playboy",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "Playboy.br",
-      "channel_name": "PLAYBOY",
-      "date": "2026-12-29",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/playboy: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "PlayboyHD.br",
