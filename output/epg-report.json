@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:40:28.437536-03:00",
+  "generated_at": "2026-12-31T07:55:32.870017-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG-M3U/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -46,12 +46,12 @@
   ],
   "channels": {
     "configured": 61,
-    "with_programs": 46
+    "with_programs": 47
   },
   "programs": {
-    "total": 1069,
+    "total": 1092,
     "by_source": {
-      "fallback": 1069
+      "fallback": 1092
     },
     "by_channel": {
       "Band.br": 18,
@@ -95,6 +95,7 @@
       "TVAntena10.br": 16,
       "TVBrasil.br": 59,
       "TVCidadeVerde.br": 17,
+      "TVClube.br": 23,
       "TVCultura.br": 59,
       "VenusTV.br": 18,
       "Viva.br": 31,
@@ -103,9 +104,9 @@
     }
   },
   "attempts": {
-    "total": 156,
-    "successful": 92,
-    "failed": 64
+    "total": 154,
+    "successful": 94,
+    "failed": 60
   },
   "files": {
     "epg": "output/epg.xml",
@@ -121,21 +122,10 @@
       "date": "2026-12-31",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 23,
       "url": "https://mi.tv/br/canais/tv-clube-hd-1",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "TVClube.br",
-      "channel_name": "TV CLUBE",
-      "date": "2026-12-31",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/tv-clube-hd-1: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "TVClube.br",
@@ -143,21 +133,10 @@
       "date": "2027-01-01",
       "source": "mitv",
       "priority": 1,
-      "success": false,
-      "programs": 0,
+      "success": true,
+      "programs": 23,
       "url": "https://mi.tv/br/canais/tv-clube-hd-1",
-      "error": "Nenhuma programação válida encontrada (0)."
-    },
-    {
-      "channel_id": "TVClube.br",
-      "channel_name": "TV CLUBE",
-      "date": "2027-01-01",
-      "source": "guiadetv",
-      "priority": 2,
-      "success": false,
-      "programs": 0,
-      "url": "https://www.guiadetv.com/busca",
-      "error": "https://www.guiadetv.com/canal/tv-clube-hd-1: nenhum programa; https://www.guiadetv.com: nenhum programa; https://www.guiadetv.com/busca: nenhum programa"
+      "error": ""
     },
     {
       "channel_id": "Cancaonova.br",
