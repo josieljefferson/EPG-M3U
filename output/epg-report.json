@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T08:19:10.296265-03:00",
+  "generated_at": "2027-01-01T18:52:44.245910-03:00",
   "epg_url": "https://raw.githubusercontent.com/josieljefferson/EPG-M3U/refs/heads/main/output/epg.xml.gz",
   "settings": {
     "days": 2,
@@ -49,9 +49,9 @@
     "with_programs": 47
   },
   "programs": {
-    "total": 1127,
+    "total": 1130,
     "by_source": {
-      "fallback": 1127
+      "fallback": 1130
     },
     "by_channel": {
       "Band.br": 19,
@@ -79,7 +79,7 @@
       "Premiere6.br": 3,
       "Premiere7.br": 3,
       "RecordTV.br": 25,
-      "RedeGloboTeresina.br": 22,
+      "RedeGloboTeresina.br": 23,
       "RedeTV.br": 19,
       "SBT.br": 15,
       "SBTNews.br": 10,
@@ -91,11 +91,11 @@
       "SporTV2.br": 12,
       "SporTV3.br": 13,
       "TNT.br": 29,
-      "TVAlvoradaDoSul.br": 22,
+      "TVAlvoradaDoSul.br": 23,
       "TVAntena10.br": 19,
       "TVBrasil.br": 53,
       "TVCidadeVerde.br": 17,
-      "TVClube.br": 22,
+      "TVClube.br": 23,
       "TVCultura.br": 60,
       "VenusTV.br": 18,
       "Viva.br": 30,
@@ -123,7 +123,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 22,
+      "programs": 23,
       "url": "https://mi.tv/br/canais/tv-clube-hd-1",
       "error": ""
     },
@@ -134,7 +134,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 22,
+      "programs": 23,
       "url": "https://mi.tv/br/canais/tv-clube-hd-1",
       "error": ""
     },
@@ -1641,7 +1641,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 22,
+      "programs": 23,
       "url": "https://mi.tv/br/canais/tv-alvorada-do-sul-hd",
       "error": ""
     },
@@ -1652,7 +1652,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 22,
+      "programs": 23,
       "url": "https://mi.tv/br/canais/tv-alvorada-do-sul-hd",
       "error": ""
     },
@@ -1773,7 +1773,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 22,
+      "programs": 23,
       "url": "https://mi.tv/br/canais/rede-globo-teresina",
       "error": ""
     },
@@ -1784,7 +1784,7 @@
       "source": "mitv",
       "priority": 1,
       "success": true,
-      "programs": 22,
+      "programs": 23,
       "url": "https://mi.tv/br/canais/rede-globo-teresina",
       "error": ""
     },
